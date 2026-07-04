@@ -24,7 +24,7 @@
   <img alt="Data" src="https://img.shields.io/badge/Data-Python%20%7C%20LaTeX%20%7C%20Reports-b45309" />
 </p>
 
-> Snapshot: 2026-06-24, UTC+8. This README is based on public GitHub repositories plus a small amount of resume context from local profile materials. Private contact details and non-public files are intentionally not included.
+> Snapshot: 2026-07-05, UTC+8. This README is based on public GitHub repositories plus a small amount of resume context from local profile materials. Private contact details and non-public files are intentionally not included.
 
 ## Portfolio Map
 
@@ -38,6 +38,8 @@ flowchart LR
 
     E --> E1["qianrushidazuoye"]
     E --> E2["ARM temperature sensing"]
+    E --> E3["Energia water dispenser"]
+    E --> E4["Energia smart scale"]
     A --> A1["AMS Assistant"]
     A --> A2["Excel Sync Manager"]
     R --> R1["D2NN-ViT-KD-final"]
@@ -61,7 +63,7 @@ pie title Public code language snapshot
 
 | Area | Public evidence | Representative repositories |
 | --- | --- | --- |
-| Embedded systems | ARM Cortex-M4/TM4C1294 firmware, Keil projects, sensors, LCD/TM1638 UI, UART/encoding/frequency-control logic | [`qianrushidazuoye`](https://github.com/Cyh29hao/qianrushidazuoye), [`ARM-based-temperature-sensing-and-transmission-project`](https://github.com/Cyh29hao/ARM-based-temperature-sensing-and-transmission-project) |
+| Embedded systems | ARM Cortex-M4/TM4C1294 firmware, Energia sketches, sensors, LCD/TM1638 UI, UART/encoding/frequency-control logic, finite-state-machine coursework prototypes | [`qianrushidazuoye`](https://github.com/Cyh29hao/qianrushidazuoye), [`ARM-based-temperature-sensing-and-transmission-project`](https://github.com/Cyh29hao/ARM-based-temperature-sensing-and-transmission-project), [`Simple-water-dispenser-based-on-Energia`](https://github.com/Cyh29hao/Simple-water-dispenser-based-on-Energia), [`smart-electronic-scale-based-on-Energia`](https://github.com/Cyh29hao/smart-electronic-scale-based-on-Energia) |
 | Python automation | Local-first tools for Excel/Word workflows, maritime-service automation, mail/event extraction, packaging and Windows launch scripts | [`AMS-Assistant-for-Maritime-Service`](https://github.com/Cyh29hao/AMS-Assistant-for-Maritime-Service), [`Automatic-Sync-Assistant-for-Excel-Files`](https://github.com/Cyh29hao/Automatic-Sync-Assistant-for-Excel-Files) |
 | AI and research computing | D2NN experiments, ViT comparison, knowledge distillation, CIFAR-10/MNIST notebooks, smoke tests and reproducibility notes | [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final), [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) |
 | Web and documentation | Lab website, static game, README/release docs, public/private boundary documents | [`The-SJTU-Intelligent-Optoelectronic-Computing-Lab`](https://github.com/Cyh29hao/The-SJTU-Intelligent-Optoelectronic-Computing-Lab), [`Static-Online-Minesweeper-Game`](https://github.com/Cyh29hao/Static-Online-Minesweeper-Game) |
@@ -91,7 +93,9 @@ pie title Public code language snapshot
 
 - [`qianrushidazuoye`](https://github.com/Cyh29hao/qianrushidazuoye) 是 ARM 大作业智能联网时钟系统，包含 S800/TM4C1294 板端 C 程序和 Python/PyQt5 PC 上位机。
 - [`ARM-based-temperature-sensing-and-transmission-project`](https://github.com/Cyh29hao/ARM-based-temperature-sensing-and-transmission-project) 是《工程实践与科技创新 II》综合实验归档，基于 ARM Cortex-M4/TM4C1294 平台，保留双板 Keil 工程、共享编码/频率控制模块和最终报告。
-- 公开代码中能看到的具体内容包括：LM75BD 温度采集、ADC/电压数据、LCD/TM1638 显示、按键交互、双板数据编码发送/解析、频率测量、红外输入、PWM 蜂鸣器/音乐联动、UART/事件协议等。
+- [`Simple-water-dispenser-based-on-Energia`](https://github.com/Cyh29hao/Simple-water-dispenser-based-on-Energia) 是 Energia 简易饮水机状态机项目，用 PUSH1/PUSH2、红/绿 LED 和 TimerA 中断模拟童锁、解锁和放水流程。
+- [`smart-electronic-scale-based-on-Energia`](https://github.com/Cyh29hao/smart-electronic-scale-based-on-Energia) 是 Energia + HX711 智能电子秤原型，包含默认/进阶校准、去皮、单位切换、滑动窗口滤波和串口输出。
+- 公开代码中能看到的具体内容包括：LM75BD 温度采集、ADC/电压数据、HX711 称重采样、LCD/TM1638 显示、按键交互、状态机、双板数据编码发送/解析、频率测量、红外输入、PWM 蜂鸣器/音乐联动、UART/事件协议等。
 
 ### 2. Python 自动化与本地工具
 
@@ -122,7 +126,7 @@ pie title Public code language snapshot
 
 | 层面 | 已公开证据 |
 | --- | --- |
-| 嵌入式 | C, ARM Cortex-M4, TM4C1294NCPDT, Keil uVision5/MDK-ARM, ARMCC 5.x, DriverLib, CMSIS/RTE, LCD/TM1638, LM75BD, ADC, PWM, UART, IR, frequency measurement |
+| 嵌入式 | C/C++, Energia, ARM Cortex-M4, TM4C1294NCPDT, Keil uVision5/MDK-ARM, ARMCC 5.x, DriverLib, CMSIS/RTE, LCD/TM1638, LM75BD, HX711, ADC, PWM, UART, IR, TimerA, finite-state machines, frequency measurement |
 | Python 工具 | Python, PyQt5, FastAPI, SQLite, IMAP, Selenium, pandas, NumPy, matplotlib, pyserial, file watching, PyInstaller/release scripts |
 | AI/研究 | PyTorch, torchvision, Jupyter Notebook, D2NN, ViT-B/16, knowledge distillation, CIFAR-10, MNIST, smoke tests and reproducibility docs |
 | Web | Flask, HTML, CSS, JavaScript, GitHub Pages, Render-style deployment, reverse proxy/SSL deployment experience from lab website materials |
@@ -131,11 +135,11 @@ pie title Public code language snapshot
 
 ## 语言占比说明
 
-这个占比不是能力评分，只是公开仓库的代码体量组成。刚完成提交的 ARM 温度传感器仓库会显著增加 C/头文件体量，尤其是 TM4C driverlib 和 inc 支持文件。
+这个占比不是能力评分，只是公开仓库的代码体量组成。Energia 饮水机和电子秤是小型嵌入式归档，本次只更新项目索引和文字说明，未重新计算语言占比。
 
 | Language | Approx. share | 主要来源 |
 | --- | ---: | --- |
-| C | 66.37% | ARM 智能时钟、ARM 温度采集/传输双板工程、TM4C 支持文件 |
+| C | 66.37% | ARM 智能时钟、ARM 温度采集/传输双板工程、Energia 饮水机/电子秤 sketch、TM4C 支持文件 |
 | Jupyter Notebook | 23.65% | D2NN / ViT / KD 研究 notebook |
 | Python | 7.55% | 自动化工具、上位机、数据分析、ML 脚本、Codex skill |
 | HTML/CSS/JavaScript | 1.15% | 实验室网站、静态扫雷、网页 UI |
@@ -148,6 +152,8 @@ pie title Public code language snapshot
 | --- | --- | --- | --- |
 | [`qianrushidazuoye`](https://github.com/Cyh29hao/qianrushidazuoye) | ARM 智能联网时钟系统；S800/TM4C1294 板端 C 程序 + PyQt5 PC 上位机。 | C, ARM, TM4C1294, Keil, UART, SysTick, PyQt5, pyserial | 课程大作业归档/提交准备版本。 |
 | [`ARM-based-temperature-sensing-and-transmission-project`](https://github.com/Cyh29hao/ARM-based-temperature-sensing-and-transmission-project) | ARM 温度采集与传输综合实验；双板 Keil 工程、共享编码模块、最终报告。 | C, ARM Cortex-M4, TM4C1294, LM75BD, ADC, LCD, TM1638, PWM, IR, Keil | 已提交公开归档。 |
+| [`Simple-water-dispenser-based-on-Energia`](https://github.com/Cyh29hao/Simple-water-dispenser-based-on-Energia) | Energia 简易饮水机状态机；童锁、解锁、放水三态模拟，按键事件和 LED 状态反馈。 | Energia, C/C++, TimerA, finite-state machine, PUSH1/PUSH2, LED | 已提交公开归档。 |
+| [`smart-electronic-scale-based-on-Energia`](https://github.com/Cyh29hao/smart-electronic-scale-based-on-Energia) | Energia + HX711 智能电子秤；校准、去皮、单位切换、滑动窗口滤波和串口重量输出。 | Energia, C/C++, HX711, TimerA, calibration, serial output | 已提交公开归档。 |
 | [`AMS-Assistant-for-Maritime-Service`](https://github.com/Cyh29hao/AMS-Assistant-for-Maritime-Service) | 航运业务本地桌面自动化工作台。 | Python, desktop app, Excel/Word automation, browser automation, packaging | 可展示的业务自动化原型。 |
 | [`Mail-Sorting-Assistant-for-Maritime-Service`](https://github.com/Cyh29hao/Mail-Sorting-Assistant-for-Maritime-Service) | 航运邮件同步、抽取和查询 MVP。 | Python, FastAPI, SQLite, IMAP, web UI | 可运行 MVP。 |
 | [`Automatic-Sync-Assistant-for-Excel-Files`](https://github.com/Cyh29hao/Automatic-Sync-Assistant-for-Excel-Files) | Excel 文件同步管理器。 | Python, GUI, Excel automation, PyInstaller | 小型本地工具。 |
@@ -188,7 +194,9 @@ My public repositories are mostly about embedded systems, AI/optoelectronic comp
 
 - [`qianrushidazuoye`](https://github.com/Cyh29hao/qianrushidazuoye) is an ARM intelligent networked clock system with S800/TM4C1294 firmware and a Python/PyQt5 PC host.
 - [`ARM-based-temperature-sensing-and-transmission-project`](https://github.com/Cyh29hao/ARM-based-temperature-sensing-and-transmission-project) is the final archive for an ARM temperature sensing and transmission course project. It contains dual-board Keil projects, shared codec/frequency-control modules, and the final report.
-- Public code covers LM75BD temperature sensing, ADC/voltage data, LCD/TM1638 display, key input, two-board data encoding/transmission/parsing, frequency measurement, infrared input, PWM buzzer/music output, UART, and event-style communication.
+- [`Simple-water-dispenser-based-on-Energia`](https://github.com/Cyh29hao/Simple-water-dispenser-based-on-Energia) is an Energia finite-state-machine prototype for a three-state water-dispenser simulator with child lock, dispensing, and LED feedback.
+- [`smart-electronic-scale-based-on-Energia`](https://github.com/Cyh29hao/smart-electronic-scale-based-on-Energia) is an Energia + HX711 smart-scale prototype with calibration, tare, unit switching, smoothing, and serial output.
+- Public code covers LM75BD temperature sensing, ADC/voltage data, HX711 load-cell sampling, LCD/TM1638 display, key input, finite-state machines, two-board data encoding/transmission/parsing, frequency measurement, infrared input, PWM buzzer/music output, UART, and event-style communication.
 
 ### 2. Python Automation and Local Tools
 
@@ -219,7 +227,7 @@ My public repositories are mostly about embedded systems, AI/optoelectronic comp
 
 | Layer | Public evidence |
 | --- | --- |
-| Embedded | C, ARM Cortex-M4, TM4C1294NCPDT, Keil uVision5/MDK-ARM, ARMCC 5.x, DriverLib, CMSIS/RTE, LCD/TM1638, LM75BD, ADC, PWM, UART, IR, frequency measurement |
+| Embedded | C/C++, Energia, ARM Cortex-M4, TM4C1294NCPDT, Keil uVision5/MDK-ARM, ARMCC 5.x, DriverLib, CMSIS/RTE, LCD/TM1638, LM75BD, HX711, ADC, PWM, UART, IR, TimerA, finite-state machines, frequency measurement |
 | Python tools | Python, PyQt5, FastAPI, SQLite, IMAP, Selenium, pandas, NumPy, matplotlib, pyserial, file watching, PyInstaller/release scripts |
 | AI/research | PyTorch, torchvision, Jupyter Notebook, D2NN, ViT-B/16, knowledge distillation, CIFAR-10, MNIST, smoke tests and reproducibility docs |
 | Web | Flask, HTML, CSS, JavaScript, GitHub Pages, Render-style deployment, reverse proxy/SSL deployment experience from lab website materials |
@@ -228,11 +236,11 @@ My public repositories are mostly about embedded systems, AI/optoelectronic comp
 
 ## Language Footprint
 
-These are repository composition numbers, not a skill score. The newly committed ARM temperature project increases the C share significantly because it includes TM4C driver headers and support files.
+These are repository composition numbers, not a skill score. The Energia water-dispenser and smart-scale repositories are small embedded archives; this update refreshes the project index and descriptions without recalculating the language percentages.
 
 | Language | Approx. share | Main source |
 | --- | ---: | --- |
-| C | 66.37% | ARM clock project, ARM temperature sensing/transmission project, TM4C support files |
+| C | 66.37% | ARM clock project, ARM temperature sensing/transmission project, Energia water-dispenser/smart-scale sketches, TM4C support files |
 | Jupyter Notebook | 23.65% | D2NN / ViT / KD research notebooks |
 | Python | 7.55% | automation tools, PC host, data analysis, ML scripts, Codex skill |
 | HTML/CSS/JavaScript | 1.15% | lab website, static Minesweeper, small web UIs |
@@ -245,6 +253,8 @@ These are repository composition numbers, not a skill score. The newly committed
 | --- | --- | --- | --- |
 | [`qianrushidazuoye`](https://github.com/Cyh29hao/qianrushidazuoye) | ARM intelligent networked clock system: S800/TM4C1294 firmware plus a PyQt5 PC host. | C, ARM, TM4C1294, Keil, UART, SysTick, PyQt5, pyserial | Coursework archive / submission-ready version. |
 | [`ARM-based-temperature-sensing-and-transmission-project`](https://github.com/Cyh29hao/ARM-based-temperature-sensing-and-transmission-project) | ARM temperature sensing and transmission experiment: dual-board Keil projects, shared codec modules, final report. | C, ARM Cortex-M4, TM4C1294, LM75BD, ADC, LCD, TM1638, PWM, IR, Keil | Public final archive. |
+| [`Simple-water-dispenser-based-on-Energia`](https://github.com/Cyh29hao/Simple-water-dispenser-based-on-Energia) | Energia water-dispenser finite-state machine: child lock, unlocked idle, dispensing, button events, and LED feedback. | Energia, C/C++, TimerA, finite-state machine, PUSH1/PUSH2, LED | Public coursework archive. |
+| [`smart-electronic-scale-based-on-Energia`](https://github.com/Cyh29hao/smart-electronic-scale-based-on-Energia) | Energia + HX711 smart scale: calibration, tare, unit switching, smoothing, and serial weight output. | Energia, C/C++, HX711, TimerA, calibration, serial output | Public coursework archive. |
 | [`AMS-Assistant-for-Maritime-Service`](https://github.com/Cyh29hao/AMS-Assistant-for-Maritime-Service) | Local desktop automation workbench for maritime-service workflows. | Python, desktop app, Excel/Word automation, browser automation, packaging | Business automation prototype. |
 | [`Mail-Sorting-Assistant-for-Maritime-Service`](https://github.com/Cyh29hao/Mail-Sorting-Assistant-for-Maritime-Service) | Mail sync, extraction, and query MVP for maritime-service messages. | Python, FastAPI, SQLite, IMAP, web UI | Runnable MVP. |
 | [`Automatic-Sync-Assistant-for-Excel-Files`](https://github.com/Cyh29hao/Automatic-Sync-Assistant-for-Excel-Files) | Excel file synchronization manager. | Python, GUI, Excel automation, PyInstaller | Small local utility. |
