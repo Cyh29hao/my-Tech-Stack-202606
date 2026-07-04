@@ -36,6 +36,42 @@ const projects = [
     }
   },
   {
+    name: "Simple-water-dispenser-based-on-Energia",
+    url: "https://github.com/Cyh29hao/Simple-water-dispenser-based-on-Energia",
+    lane: "embedded",
+    tags: ["Energia", "C/C++", "TimerA", "FSM", "LED"],
+    zh: {
+      lane: "嵌入式",
+      summary: "Energia 简易饮水机状态机项目，用按键和 LED 模拟童锁、解锁和放水流程。",
+      detail: "公开仓库包含三态 FSM sketch、TimerA 20 ms 轮询工具、状态图/流程图和中英双语 README；课程报告和任务书未公开。",
+      status: "公开课程归档"
+    },
+    en: {
+      lane: "Embedded",
+      summary: "Energia water-dispenser finite-state-machine prototype using buttons and LEDs for child-lock and dispensing flow.",
+      detail: "The public repo includes the three-state FSM sketch, TimerA 20 ms polling helper, state/flow diagrams, and bilingual README; course reports and task sheets are excluded.",
+      status: "Public coursework archive"
+    }
+  },
+  {
+    name: "smart-electronic-scale-based-on-Energia",
+    url: "https://github.com/Cyh29hao/smart-electronic-scale-based-on-Energia",
+    lane: "embedded",
+    tags: ["Energia", "C/C++", "HX711", "TimerA", "Calibration"],
+    zh: {
+      lane: "嵌入式",
+      summary: "Energia + HX711 智能电子秤原型，支持校准、去皮、单位切换、滤波和串口输出。",
+      detail: "公开仓库包含 HX711 读数驱动、两点/多点线性拟合、20 样本滑动窗口、PUSH1/PUSH2 交互和重建后的公开状态机文档。",
+      status: "公开课程归档"
+    },
+    en: {
+      lane: "Embedded",
+      summary: "Energia + HX711 smart-scale prototype with calibration, tare, unit switching, smoothing, and serial output.",
+      detail: "The public repo includes the HX711 read helper, two-/multi-point linear fitting, 20-sample smoothing, PUSH1/PUSH2 interaction, and a clean rebuilt state-machine document.",
+      status: "Public coursework archive"
+    }
+  },
+  {
     name: "AMS-Assistant-for-Maritime-Service",
     url: "https://github.com/Cyh29hao/AMS-Assistant-for-Maritime-Service",
     lane: "automation",
