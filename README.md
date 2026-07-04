@@ -42,6 +42,7 @@ flowchart LR
     E --> E4["Energia smart scale"]
     A --> A1["AMS Assistant"]
     A --> A2["Excel Sync Manager"]
+    R --> R0["D2NN Ver11r reproducible"]
     R --> R1["D2NN-ViT-KD-final"]
     R --> R2["D2NN research practices"]
     W --> W1["SJTU lab website"]
@@ -65,7 +66,7 @@ pie title Public code language snapshot
 | --- | --- | --- |
 | Embedded systems | ARM Cortex-M4/TM4C1294 firmware, Energia sketches, sensors, LCD/TM1638 UI, UART/encoding/frequency-control logic, finite-state-machine coursework prototypes | [`qianrushidazuoye`](https://github.com/Cyh29hao/qianrushidazuoye), [`ARM-based-temperature-sensing-and-transmission-project`](https://github.com/Cyh29hao/ARM-based-temperature-sensing-and-transmission-project), [`Simple-water-dispenser-based-on-Energia`](https://github.com/Cyh29hao/Simple-water-dispenser-based-on-Energia), [`smart-electronic-scale-based-on-Energia`](https://github.com/Cyh29hao/smart-electronic-scale-based-on-Energia) |
 | Python automation | Local-first tools for Excel/Word workflows, maritime-service automation, mail/event extraction, packaging and Windows launch scripts | [`AMS-Assistant-for-Maritime-Service`](https://github.com/Cyh29hao/AMS-Assistant-for-Maritime-Service), [`Automatic-Sync-Assistant-for-Excel-Files`](https://github.com/Cyh29hao/Automatic-Sync-Assistant-for-Excel-Files) |
-| AI and research computing | D2NN experiments, ViT comparison, knowledge distillation, CIFAR-10/MNIST notebooks, smoke tests and reproducibility notes | [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final), [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) |
+| AI and research computing | D2NN experiments, ViT comparison, knowledge distillation, CIFAR-10/MNIST notebooks, smoke tests and reproducibility notes | [`D2NN-ViT-KD-Ver11r-Reproducible`](https://github.com/Cyh29hao/D2NN-ViT-KD-Ver11r-Reproducible), [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final), [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) |
 | Web and documentation | Lab website, static game, README/release docs, public/private boundary documents | [`The-SJTU-Intelligent-Optoelectronic-Computing-Lab`](https://github.com/Cyh29hao/The-SJTU-Intelligent-Optoelectronic-Computing-Lab), [`Static-Online-Minesweeper-Game`](https://github.com/Cyh29hao/Static-Online-Minesweeper-Game) |
 | Data analysis | Selenium collection, statistical analysis, CSV/XLSX datasets, LaTeX reports | [`clash-royale-card-balance-statistics`](https://github.com/Cyh29hao/clash-royale-card-balance-statistics) |
 
@@ -105,6 +106,7 @@ pie title Public code language snapshot
 
 ### 3. AI 光计算、D2NN 与研究复现
 
+- [`D2NN-ViT-KD-Ver11r-Reproducible`](https://github.com/Cyh29hao/D2NN-ViT-KD-Ver11r-Reproducible) 是从 diffraction backbone best67 线整理出的 Version 11r 严格开源复现版，包含 notebook、烟测脚本、CPU 诊断证据、版本说明和外部资产准备脚本；数据集、ViT 权重和 checkpoint 不进入源码仓库。
 - [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final) 是 Ver11r 易复现包，包含 notebook、requirements、CIFAR-10/MNIST 数据位置、ViT-B/16 权重 cache、烟测脚本、3090/JupyterLab 运行指南和报告。
 - [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) 是个人 D2NN 研究练习空间，包含 D2NN、ViT、KD、CIFAR-10 等 notebook 与设计笔记。
 - [`D2NN-Forked-`](https://github.com/Cyh29hao/D2NN-Forked-) 是 fork/practice 仓库，记录 D2NN、Beam Diffraction、MNIST/CIFAR-10、ViT vs D2NN 对比等探索。
@@ -158,6 +160,7 @@ pie title Public code language snapshot
 | [`Mail-Sorting-Assistant-for-Maritime-Service`](https://github.com/Cyh29hao/Mail-Sorting-Assistant-for-Maritime-Service) | 航运邮件同步、抽取和查询 MVP。 | Python, FastAPI, SQLite, IMAP, web UI | 可运行 MVP。 |
 | [`Automatic-Sync-Assistant-for-Excel-Files`](https://github.com/Cyh29hao/Automatic-Sync-Assistant-for-Excel-Files) | Excel 文件同步管理器。 | Python, GUI, Excel automation, PyInstaller | 小型本地工具。 |
 | [`The-SJTU-Intelligent-Optoelectronic-Computing-Lab`](https://github.com/Cyh29hao/The-SJTU-Intelligent-Optoelectronic-Computing-Lab) | 实验室网站仓库；[打开线上网站](https://opticompt-lab.sjtu.edu.cn)。 | Python, HTML, CSS, deployment | 公开网站仓库。 |
+| [`D2NN-ViT-KD-Ver11r-Reproducible`](https://github.com/Cyh29hao/D2NN-ViT-KD-Ver11r-Reproducible) | D2NN Version 11r 严格开源复现版；保留可运行说明、版本说明、烟测脚本和诊断证据。 | Jupyter, Python, PyTorch, ViT, D2NN, reproducibility | 严格开源复现版。 |
 | [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final) | D2NN/ViT/KD 易复现包。 | Jupyter, Python, PyTorch, ViT, D2NN, CIFAR-10 | 复现包。 |
 | [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) | 个人 D2NN 研究练习 notebooks。 | Jupyter, D2NN, ViT, KD | 研究练习空间。 |
 | [`D2NN-Forked-`](https://github.com/Cyh29hao/D2NN-Forked-) | D2NN fork/practice 仓库。 | Jupyter, PyTorch, D2NN, beam diffraction | Fork/practice。 |
@@ -206,6 +209,7 @@ My public repositories are mostly about embedded systems, AI/optoelectronic comp
 
 ### 3. AI, D2NN, and Research Computing
 
+- [`D2NN-ViT-KD-Ver11r-Reproducible`](https://github.com/Cyh29hao/D2NN-ViT-KD-Ver11r-Reproducible) is the strict open-source reproducible Version 11r archive curated from the diffraction-backbone best67 line. It includes the notebook, smoke scripts, CPU diagnostic evidence, version notes, and external asset-preparation script; datasets, ViT weights, and checkpoints stay outside source control.
 - [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final) is a reproducible Ver11r package with notebooks, requirements, data paths, ViT-B/16 weight cache, smoke tests, a GPU/JupyterLab guide, and reports.
 - [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) collects personal D2NN practice notebooks and notes around D2NN, ViT, knowledge distillation, CIFAR-10, and MNIST.
 - [`D2NN-Forked-`](https://github.com/Cyh29hao/D2NN-Forked-) is a fork/practice repository for D2NN, beam diffraction, MNIST/CIFAR-10, and ViT-vs-D2NN comparison work.
@@ -236,7 +240,7 @@ My public repositories are mostly about embedded systems, AI/optoelectronic comp
 
 ## Language Footprint
 
-These are repository composition numbers, not a skill score. The Energia water-dispenser and smart-scale repositories are small embedded archives; this update refreshes the project index and descriptions without recalculating the language percentages.
+These are repository composition numbers, not a skill score. The Energia water-dispenser, smart-scale, and D2NN Ver11r reproducibility repositories are small curated archives; this update refreshes the project index and descriptions without recalculating the language percentages.
 
 | Language | Approx. share | Main source |
 | --- | ---: | --- |
@@ -259,6 +263,7 @@ These are repository composition numbers, not a skill score. The Energia water-d
 | [`Mail-Sorting-Assistant-for-Maritime-Service`](https://github.com/Cyh29hao/Mail-Sorting-Assistant-for-Maritime-Service) | Mail sync, extraction, and query MVP for maritime-service messages. | Python, FastAPI, SQLite, IMAP, web UI | Runnable MVP. |
 | [`Automatic-Sync-Assistant-for-Excel-Files`](https://github.com/Cyh29hao/Automatic-Sync-Assistant-for-Excel-Files) | Excel file synchronization manager. | Python, GUI, Excel automation, PyInstaller | Small local utility. |
 | [`The-SJTU-Intelligent-Optoelectronic-Computing-Lab`](https://github.com/Cyh29hao/The-SJTU-Intelligent-Optoelectronic-Computing-Lab) | Lab website repository; [open live site](https://opticompt-lab.sjtu.edu.cn). | Python, HTML, CSS, deployment | Public website repository. |
+| [`D2NN-ViT-KD-Ver11r-Reproducible`](https://github.com/Cyh29hao/D2NN-ViT-KD-Ver11r-Reproducible) | Strict open-source D2NN Version 11r reproducibility archive with run instructions, version notes, smoke scripts, and diagnostic evidence. | Jupyter, Python, PyTorch, ViT, D2NN, reproducibility | Strict reproducibility archive. |
 | [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final) | Reproducible D2NN/ViT/KD package. | Jupyter, Python, PyTorch, ViT, D2NN, CIFAR-10 | Reproducibility package. |
 | [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) | Personal D2NN research-practice notebooks. | Jupyter, D2NN, ViT, KD | Research-practice workspace. |
 | [`D2NN-Forked-`](https://github.com/Cyh29hao/D2NN-Forked-) | Fork/practice D2NN repository. | Jupyter, PyTorch, D2NN, beam diffraction | Fork/practice. |

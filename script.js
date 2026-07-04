@@ -144,6 +144,24 @@ const projects = [
     }
   },
   {
+    name: "D2NN-ViT-KD-Ver11r-Reproducible",
+    url: "https://github.com/Cyh29hao/D2NN-ViT-KD-Ver11r-Reproducible",
+    lane: "research",
+    tags: ["Jupyter", "PyTorch", "D2NN", "ViT", "Reproducibility"],
+    zh: {
+      lane: "研究",
+      summary: "D2NN Version 11r 严格开源复现版。",
+      detail: "从 diffraction backbone 的 best67 Ver11r 线整理而来，保留 notebook、烟测脚本、CPU 诊断证据、版本说明和外部资产准备脚本；数据集、ViT 权重和 checkpoint 不进入源码仓库。",
+      status: "严格开源复现版"
+    },
+    en: {
+      lane: "Research",
+      summary: "Strict open-source reproducible archive for D2NN Version 11r.",
+      detail: "Curated from the best67 Ver11r line under the diffraction-backbone work: notebook, smoke scripts, CPU diagnostic evidence, version notes, and asset-preparation script are included; datasets, ViT weights, and checkpoints stay outside source control.",
+      status: "Strict reproducibility archive"
+    }
+  },
+  {
     name: "My-own-D2NN-Research-Practices",
     url: "https://github.com/Cyh29hao/My-own-D2NN-Research-Practices",
     lane: "research",
