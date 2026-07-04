@@ -180,6 +180,42 @@ const projects = [
     }
   },
   {
+    name: "D2NN-Forked-",
+    url: "https://github.com/Cyh29hao/D2NN-Forked-",
+    lane: "research",
+    tags: ["Jupyter", "PyTorch", "D2NN", "Diffraction"],
+    zh: {
+      lane: "研究",
+      summary: "D2NN fork/practice 仓库，记录早期光衍射神经网络探索。",
+      detail: "README 与文件结构指向 D2NN、Beam Diffraction、MNIST/CIFAR-10、ViT vs D2NN 对比等练习内容，适合作为研究入门痕迹而非最终复现包。",
+      status: "Fork/practice"
+    },
+    en: {
+      lane: "Research",
+      summary: "D2NN fork/practice repository for early diffractive-neural-network exploration.",
+      detail: "The README and file structure point to D2NN, beam diffraction, MNIST/CIFAR-10, and ViT-vs-D2NN comparison practice; this is an exploratory archive rather than a final reproducibility package.",
+      status: "Fork/practice"
+    }
+  },
+  {
+    name: "SJTUCTF-2026-Experience",
+    url: "https://github.com/Cyh29hao/SJTUCTF-2026-Experience",
+    lane: "security",
+    tags: ["CTF", "Web Security", "Crypto", "Reverse", "Codex"],
+    zh: {
+      lane: "安全",
+      summary: "SJTUCTF 2026 线上/线下赛经历归档。",
+      detail: "README 明确记录线上赛 Codex 辅助解题、线下赛断网自主思考，两场均获二等奖并累计近 700 元奖金；write-up 以 private Gist 导入为主线，同时标注 AI 辅助与能力边界。",
+      status: "CTF 经历归档"
+    },
+    en: {
+      lane: "Security",
+      summary: "SJTUCTF 2026 online/offline competition experience archive.",
+      detail: "The README records Codex-assisted online solving, no-network offline solving, two second-prize results, and nearly 700 CNY in total prizes. Imported Gist write-ups are clearly marked as AI-assisted and bounded evidence.",
+      status: "CTF experience archive"
+    }
+  },
+  {
     name: "The-SJTU-Intelligent-Optoelectronic-Computing-Lab",
     url: "https://github.com/Cyh29hao/The-SJTU-Intelligent-Optoelectronic-Computing-Lab",
     liveUrl: "https://opticompt-lab.sjtu.edu.cn",
@@ -215,6 +251,24 @@ const projects = [
       summary: "Static online Minesweeper game, directly playable on GitHub Pages.",
       detail: "The repo contains a GitHub Pages entry, index.html, app.js, puzzle audit script, verification page, and Supabase schema.",
       status: "Static game"
+    }
+  },
+  {
+    name: "Aesthetics-Course-Essay-Preparation",
+    url: "https://github.com/Cyh29hao/Aesthetics-Course-Essay-Preparation",
+    lane: "data",
+    tags: ["Markdown", "PDF", "Course Notes", "Writing"],
+    zh: {
+      lane: "数据",
+      summary: "美学课程论文素材索引和写作准备仓库。",
+      detail: "基于课堂字幕和课程材料整理主题索引、写作手册和论文准备材料，体现把非代码材料结构化成可复用文档的能力。",
+      status: "文档整理"
+    },
+    en: {
+      lane: "Data",
+      summary: "Aesthetics course essay material index and writing-preparation repository.",
+      detail: "Organizes lecture subtitles and course materials into topic indexes, writing notes, and essay-preparation materials, showing document-structuring work beyond code.",
+      status: "Documentation project"
     }
   },
   {
@@ -254,6 +308,24 @@ const projects = [
     }
   },
   {
+    name: "claude-code",
+    url: "https://github.com/Cyh29hao/claude-code",
+    lane: "tooling",
+    tags: ["Python", "Tests", "CLI", "Porting"],
+    zh: {
+      lane: "工具",
+      summary: "教育性 Python porting workspace。",
+      detail: "README 将其定位为 Python-first 的学习与移植练习，适合作为阅读大型工具链、整理 CLI metadata 和测试结构的学习仓库。",
+      status: "Fork；教育用途"
+    },
+    en: {
+      lane: "Tooling",
+      summary: "Educational Python porting workspace.",
+      detail: "The README frames it as a Python-first learning and porting exercise, useful for reading a larger toolchain and studying CLI metadata and tests.",
+      status: "Fork; educational use"
+    }
+  },
+  {
     name: "Interesting-algorithms-in-my-OI-journey",
     url: "https://github.com/Cyh29hao/Interesting-algorithms-in-my-OI-journey",
     lane: "tooling",
@@ -269,6 +341,25 @@ const projects = [
       summary: "Older C++ algorithm archive from OI practice.",
       detail: "The README says these were written before AI coding. File names show network flow, tree-chain decomposition, and Mo's algorithm practice.",
       status: "Algorithm archive"
+    }
+  },
+  {
+    name: "my-Tech-Stack-202606",
+    url: "https://github.com/Cyh29hao/my-Tech-Stack-202606",
+    liveUrl: "https://cyh29hao.github.io/my-Tech-Stack-202606/",
+    lane: "tooling",
+    tags: ["Markdown", "Portfolio", "GitHub Pages"],
+    zh: {
+      lane: "工具",
+      summary: "当前公开项目与技术栈索引仓库。",
+      detail: "把公开 GitHub 项目整理成中英双语 README 和 GitHub Pages 技术地图，强调证据来源、项目边界和可浏览性。",
+      status: "当前索引"
+    },
+    en: {
+      lane: "Tooling",
+      summary: "Current public project and tech-stack index repository.",
+      detail: "Organizes public GitHub projects into a bilingual README and a GitHub Pages project map with evidence sources, boundaries, and browsability.",
+      status: "Current index"
     }
   }
 ];

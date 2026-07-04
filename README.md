@@ -20,6 +20,7 @@
   <img alt="Embedded C" src="https://img.shields.io/badge/Embedded-C%20%7C%20ARM%20%7C%20Keil-0f172a" />
   <img alt="Python Automation" src="https://img.shields.io/badge/Python-Automation%20%7C%20Desktop%20Tools-2563eb" />
   <img alt="ML Research" src="https://img.shields.io/badge/ML-D2NN%20%7C%20ViT%20%7C%20KD-7c3aed" />
+  <img alt="Security" src="https://img.shields.io/badge/Security-CTF%20%7C%20Web%20%7C%20Crypto-1d4ed8" />
   <img alt="Web" src="https://img.shields.io/badge/Web-Flask%20%7C%20HTML%20%7C%20CSS-059669" />
   <img alt="Data" src="https://img.shields.io/badge/Data-Python%20%7C%20LaTeX%20%7C%20Reports-b45309" />
 </p>
@@ -33,6 +34,7 @@ flowchart LR
     P["Chen Yunhai<br/>SJTU Integrated Circuits<br/>Electronic Science and Technology"] --> E["Embedded systems<br/>ARM Cortex-M4 / TM4C1294<br/>C firmware / Keil"]
     P --> A["Automation products<br/>Python desktop tools<br/>Excel / Word / web workflows"]
     P --> R["Research computing<br/>D2NN / ViT / KD<br/>PyTorch / Jupyter"]
+    P --> S["Cybersecurity and CTF<br/>SJTUCTF 2026<br/>Web / Crypto / Reverse"]
     P --> W["Web and delivery<br/>Lab website<br/>Flask / HTML / CSS / deployment"]
     P --> D["Data and reports<br/>statistics projects<br/>Selenium / LaTeX / CSV"]
 
@@ -45,6 +47,7 @@ flowchart LR
     R --> R0["D2NN Ver11r reproducible"]
     R --> R1["D2NN-ViT-KD-final"]
     R --> R2["D2NN research practices"]
+    S --> S1["SJTUCTF 2026 Experience"]
     W --> W1["SJTU lab website"]
     W --> W2["Minesweeper game"]
     D --> D1["Clash Royale statistics"]
@@ -67,6 +70,7 @@ pie title Public code language snapshot
 | Embedded systems | ARM Cortex-M4/TM4C1294 firmware, Energia sketches, sensors, LCD/TM1638 UI, UART/encoding/frequency-control logic, finite-state-machine coursework prototypes | [`qianrushidazuoye`](https://github.com/Cyh29hao/qianrushidazuoye), [`ARM-based-temperature-sensing-and-transmission-project`](https://github.com/Cyh29hao/ARM-based-temperature-sensing-and-transmission-project), [`Simple-water-dispenser-based-on-Energia`](https://github.com/Cyh29hao/Simple-water-dispenser-based-on-Energia), [`smart-electronic-scale-based-on-Energia`](https://github.com/Cyh29hao/smart-electronic-scale-based-on-Energia) |
 | Python automation | Local-first tools for Excel/Word workflows, maritime-service automation, mail/event extraction, packaging and Windows launch scripts | [`AMS-Assistant-for-Maritime-Service`](https://github.com/Cyh29hao/AMS-Assistant-for-Maritime-Service), [`Automatic-Sync-Assistant-for-Excel-Files`](https://github.com/Cyh29hao/Automatic-Sync-Assistant-for-Excel-Files) |
 | AI and research computing | D2NN experiments, ViT comparison, knowledge distillation, CIFAR-10/MNIST notebooks, smoke tests and reproducibility notes | [`D2NN-ViT-KD-Ver11r-Reproducible`](https://github.com/Cyh29hao/D2NN-ViT-KD-Ver11r-Reproducible), [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final), [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) |
+| Cybersecurity and CTF | SJTUCTF 2026 online/offline rounds, Web/Crypto/Reverse/Misc write-ups, Codex-assisted learning notes, offline final reflection | [`SJTUCTF-2026-Experience`](https://github.com/Cyh29hao/SJTUCTF-2026-Experience) |
 | Web and documentation | Lab website, static game, README/release docs, public/private boundary documents | [`The-SJTU-Intelligent-Optoelectronic-Computing-Lab`](https://github.com/Cyh29hao/The-SJTU-Intelligent-Optoelectronic-Computing-Lab), [`Static-Online-Minesweeper-Game`](https://github.com/Cyh29hao/Static-Online-Minesweeper-Game) |
 | Data analysis | Selenium collection, statistical analysis, CSV/XLSX datasets, LaTeX reports | [`clash-royale-card-balance-statistics`](https://github.com/Cyh29hao/clash-royale-card-balance-statistics) |
 
@@ -84,7 +88,7 @@ pie title Public code language snapshot
 
 ## 简介
 
-我是陈云海，上海交通大学集成电路学院电子科学与技术专业本科生，预计 2028 年毕业。现在的公开项目主要围绕四件事展开：嵌入式系统、AI 光计算与 D2NN 实验、Python 自动化工具，以及能上线维护的网站/文档工程。
+我是陈云海，上海交通大学集成电路学院电子科学与技术专业本科生，预计 2028 年毕业。现在的公开项目主要围绕几件事展开：嵌入式系统、AI 光计算与 D2NN 实验、网络安全/CTF 学习实践、Python 自动化工具，以及能上线维护的网站/文档工程。
 
 我的兴趣不太像单一岗位标签，更接近“软硬结合 + 算法实践 + 工程落地”。简历材料里对自己的定位是：不做纯硬件，也不把自己说成纯前端；更关注能把算法、脚本、网页、自动化流程和实际需求连起来的项目。
 
@@ -111,13 +115,18 @@ pie title Public code language snapshot
 - [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) 是个人 D2NN 研究练习空间，包含 D2NN、ViT、KD、CIFAR-10 等 notebook 与设计笔记。
 - [`D2NN-Forked-`](https://github.com/Cyh29hao/D2NN-Forked-) 是 fork/practice 仓库，记录 D2NN、Beam Diffraction、MNIST/CIFAR-10、ViT vs D2NN 对比等探索。
 
-### 4. 网站、文档和数据分析
+### 4. 网络安全、CTF 与 Agent 辅助学习
+
+- [`SJTUCTF-2026-Experience`](https://github.com/Cyh29hao/SJTUCTF-2026-Experience) 是 SJTUCTF 2026 线上/线下赛经历归档：线上赛使用 Codex 辅助快速入门和解题，线下赛断网自主思考；两场均获二等奖，累计奖金近 700 元。
+- 这个仓库刻意标注了能力边界：write-up 以 private Gist 导入为主线，但很多是 AI 辅助整理稿，不等同于完整个人独立能力；`ezRSA` 被单独放为赛时未完成、赛后理解 RSA/gcd 思路的 postmortem。
+
+### 5. 网站、文档和数据分析
 
 - [`The-SJTU-Intelligent-Optoelectronic-Computing-Lab`](https://github.com/Cyh29hao/The-SJTU-Intelligent-Optoelectronic-Computing-Lab) 是上海交大光电智能计算实验室网站仓库；线上主站可直接打开：[https://opticompt-lab.sjtu.edu.cn](https://opticompt-lab.sjtu.edu.cn)。
 - [`clash-royale-card-balance-statistics`](https://github.com/Cyh29hao/clash-royale-card-balance-statistics) 是概率论与数理统计课程项目，基于 RoyaleAPI matchup 数据分析《皇室战争》卡牌平均强度与波动性关系；README 中记录了 168 张卡牌、39,429,252 场加权 matchup 样本和加权 Pearson 相关系数 `0.1476`。
 - [`Aesthetics-Course-Essay-Preparation`](https://github.com/Cyh29hao/Aesthetics-Course-Essay-Preparation) 是基于课堂字幕整理的美学课程论文素材索引和写作手册。
 
-### 5. 工具、游戏和算法旧档
+### 6. 工具、游戏和算法旧档
 
 - [`shuixian-skill`](https://github.com/Cyh29hao/shuixian-skill) 是一个 Codex skill 项目，用语言样本、聊天记录和关系偏好生成自我镜像 companion。
 - [`Static-Online-Minesweeper-Game`](https://github.com/Cyh29hao/Static-Online-Minesweeper-Game) 是一个静态在线扫雷游戏；可直接在线游玩：[https://cyh29hao.github.io/Static-Online-Minesweeper-Game/](https://cyh29hao.github.io/Static-Online-Minesweeper-Game/)。
@@ -131,13 +140,14 @@ pie title Public code language snapshot
 | 嵌入式 | C/C++, Energia, ARM Cortex-M4, TM4C1294NCPDT, Keil uVision5/MDK-ARM, ARMCC 5.x, DriverLib, CMSIS/RTE, LCD/TM1638, LM75BD, HX711, ADC, PWM, UART, IR, TimerA, finite-state machines, frequency measurement |
 | Python 工具 | Python, PyQt5, FastAPI, SQLite, IMAP, Selenium, pandas, NumPy, matplotlib, pyserial, file watching, PyInstaller/release scripts |
 | AI/研究 | PyTorch, torchvision, Jupyter Notebook, D2NN, ViT-B/16, knowledge distillation, CIFAR-10, MNIST, smoke tests and reproducibility docs |
+| 网络安全/CTF | SJTUCTF 2026, Web security, Crypto/RSA, Reverse, Misc, Web3 exposure, write-up migration, Codex-assisted learning, no-network final reflection |
 | Web | Flask, HTML, CSS, JavaScript, GitHub Pages, Render-style deployment, reverse proxy/SSL deployment experience from lab website materials |
 | 数据与文档 | CSV/XLSX, LaTeX/TeX, PDF reports, Markdown docs, README/release/public-boundary documentation |
 | 算法基础 | C/C++, data structures, graph algorithms, dynamic programming, OI practice archive |
 
 ## 语言占比说明
 
-这个占比不是能力评分，只是公开仓库的代码体量组成。Energia 饮水机和电子秤是小型嵌入式归档，本次只更新项目索引和文字说明，未重新计算语言占比。
+这个占比不是能力评分，只是公开仓库的代码体量组成。Energia 饮水机、电子秤、D2NN Ver11r 和 SJTUCTF 经历仓库都是小型整理归档，本次只更新项目索引和文字说明，未重新计算语言占比。
 
 | Language | Approx. share | 主要来源 |
 | --- | ---: | --- |
@@ -164,6 +174,7 @@ pie title Public code language snapshot
 | [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final) | D2NN/ViT/KD 易复现包。 | Jupyter, Python, PyTorch, ViT, D2NN, CIFAR-10 | 复现包。 |
 | [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) | 个人 D2NN 研究练习 notebooks。 | Jupyter, D2NN, ViT, KD | 研究练习空间。 |
 | [`D2NN-Forked-`](https://github.com/Cyh29hao/D2NN-Forked-) | D2NN fork/practice 仓库。 | Jupyter, PyTorch, D2NN, beam diffraction | Fork/practice。 |
+| [`SJTUCTF-2026-Experience`](https://github.com/Cyh29hao/SJTUCTF-2026-Experience) | SJTUCTF 2026 线上/线下赛经历归档；线上 Codex 辅助，线下断网自主，两场二等奖，近 700 元奖金，并标注 AI write-up 与能力边界。 | CTF, Web security, Crypto/RSA, Reverse, Misc, Codex | CTF 经历归档。 |
 | [`clash-royale-card-balance-statistics`](https://github.com/Cyh29hao/clash-royale-card-balance-statistics) | RoyaleAPI 数据统计课程项目。 | Python, Selenium, statistics, LaTeX | 可复现实验报告。 |
 | [`Aesthetics-Course-Essay-Preparation`](https://github.com/Cyh29hao/Aesthetics-Course-Essay-Preparation) | 美学课程论文素材索引。 | Markdown, PDF, course notes | 文档整理。 |
 | [`shuixian-skill`](https://github.com/Cyh29hao/shuixian-skill) | Codex self-mirror companion skill。 | Python, Codex Skill, transcript import | 工具/skill 项目。 |
@@ -189,7 +200,7 @@ pie title Public code language snapshot
 
 I am Chen Yunhai, an undergraduate student in Electronic Science and Technology at the School of Integrated Circuits, Shanghai Jiao Tong University. My expected graduation year is 2028.
 
-My public repositories are mostly about embedded systems, AI/optoelectronic computing experiments, Python automation tools, and web/documentation work that can be delivered and maintained. The common thread is practical engineering: connect firmware, algorithms, scripts, web interfaces, and real workflows into usable projects.
+My public repositories are mostly about embedded systems, AI/optoelectronic computing experiments, cybersecurity/CTF learning, Python automation tools, and web/documentation work that can be delivered and maintained. The common thread is practical engineering: connect firmware, algorithms, scripts, agent workflows, web interfaces, and real workflows into usable projects.
 
 ## What Is On This GitHub
 
@@ -214,13 +225,18 @@ My public repositories are mostly about embedded systems, AI/optoelectronic comp
 - [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) collects personal D2NN practice notebooks and notes around D2NN, ViT, knowledge distillation, CIFAR-10, and MNIST.
 - [`D2NN-Forked-`](https://github.com/Cyh29hao/D2NN-Forked-) is a fork/practice repository for D2NN, beam diffraction, MNIST/CIFAR-10, and ViT-vs-D2NN comparison work.
 
-### 4. Web, Documents, and Data Analysis
+### 4. Cybersecurity, CTF, and Agent-Assisted Learning
+
+- [`SJTUCTF-2026-Experience`](https://github.com/Cyh29hao/SJTUCTF-2026-Experience) archives my SJTUCTF 2026 online/offline experience: Codex-assisted online solving, no-network offline solving, second prize in both phases, and nearly 700 CNY in total prizes.
+- The repository is intentionally honest about boundaries: imported private-Gist write-ups are marked as AI-assisted drafts, and `ezRSA` is documented as a missed-during-contest but post-contest-understood RSA/gcd postmortem.
+
+### 5. Web, Documents, and Data Analysis
 
 - [`The-SJTU-Intelligent-Optoelectronic-Computing-Lab`](https://github.com/Cyh29hao/The-SJTU-Intelligent-Optoelectronic-Computing-Lab) is the repository for the SJTU Intelligent Optoelectronic Computing Lab website. The live site is directly available at [https://opticompt-lab.sjtu.edu.cn](https://opticompt-lab.sjtu.edu.cn).
 - [`clash-royale-card-balance-statistics`](https://github.com/Cyh29hao/clash-royale-card-balance-statistics) is a probability/statistics course project based on RoyaleAPI matchup data. The README reports 168 cards, 39,429,252 weighted matchup samples, and a weighted Pearson correlation of `0.1476`.
 - [`Aesthetics-Course-Essay-Preparation`](https://github.com/Cyh29hao/Aesthetics-Course-Essay-Preparation) is a lecture-subtitle-based writing and topic index for an aesthetics course essay.
 
-### 5. Tools, Game, and Algorithm Notes
+### 6. Tools, Game, and Algorithm Notes
 
 - [`shuixian-skill`](https://github.com/Cyh29hao/shuixian-skill) is a Codex skill project for building a self-mirror companion from language samples, chat records, and relationship preferences.
 - [`Static-Online-Minesweeper-Game`](https://github.com/Cyh29hao/Static-Online-Minesweeper-Game) is a static online Minesweeper game. It is playable at [https://cyh29hao.github.io/Static-Online-Minesweeper-Game/](https://cyh29hao.github.io/Static-Online-Minesweeper-Game/).
@@ -234,13 +250,14 @@ My public repositories are mostly about embedded systems, AI/optoelectronic comp
 | Embedded | C/C++, Energia, ARM Cortex-M4, TM4C1294NCPDT, Keil uVision5/MDK-ARM, ARMCC 5.x, DriverLib, CMSIS/RTE, LCD/TM1638, LM75BD, HX711, ADC, PWM, UART, IR, TimerA, finite-state machines, frequency measurement |
 | Python tools | Python, PyQt5, FastAPI, SQLite, IMAP, Selenium, pandas, NumPy, matplotlib, pyserial, file watching, PyInstaller/release scripts |
 | AI/research | PyTorch, torchvision, Jupyter Notebook, D2NN, ViT-B/16, knowledge distillation, CIFAR-10, MNIST, smoke tests and reproducibility docs |
+| Cybersecurity/CTF | SJTUCTF 2026, Web security, Crypto/RSA, Reverse, Misc, Web3 exposure, write-up migration, Codex-assisted learning, no-network final reflection |
 | Web | Flask, HTML, CSS, JavaScript, GitHub Pages, Render-style deployment, reverse proxy/SSL deployment experience from lab website materials |
 | Data/docs | CSV/XLSX, LaTeX/TeX, PDF reports, Markdown docs, README/release/public-boundary documentation |
 | Algorithms | C/C++, data structures, graph algorithms, dynamic programming, OI practice archive |
 
 ## Language Footprint
 
-These are repository composition numbers, not a skill score. The Energia water-dispenser, smart-scale, and D2NN Ver11r reproducibility repositories are small curated archives; this update refreshes the project index and descriptions without recalculating the language percentages.
+These are repository composition numbers, not a skill score. The Energia water-dispenser, smart-scale, D2NN Ver11r reproducibility, and SJTUCTF experience repositories are small curated archives; this update refreshes the project index and descriptions without recalculating the language percentages.
 
 | Language | Approx. share | Main source |
 | --- | ---: | --- |
@@ -267,6 +284,7 @@ These are repository composition numbers, not a skill score. The Energia water-d
 | [`D2NN-ViT-KD-final`](https://github.com/Cyh29hao/D2NN-ViT-KD-final) | Reproducible D2NN/ViT/KD package. | Jupyter, Python, PyTorch, ViT, D2NN, CIFAR-10 | Reproducibility package. |
 | [`My-own-D2NN-Research-Practices`](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) | Personal D2NN research-practice notebooks. | Jupyter, D2NN, ViT, KD | Research-practice workspace. |
 | [`D2NN-Forked-`](https://github.com/Cyh29hao/D2NN-Forked-) | Fork/practice D2NN repository. | Jupyter, PyTorch, D2NN, beam diffraction | Fork/practice. |
+| [`SJTUCTF-2026-Experience`](https://github.com/Cyh29hao/SJTUCTF-2026-Experience) | SJTUCTF 2026 online/offline archive: Codex-assisted online round, no-network offline final, two second-prize results, nearly 700 CNY in prizes, and explicit AI-write-up capability boundaries. | CTF, Web security, Crypto/RSA, Reverse, Misc, Codex | CTF experience archive. |
 | [`clash-royale-card-balance-statistics`](https://github.com/Cyh29hao/clash-royale-card-balance-statistics) | RoyaleAPI-based statistics course project. | Python, Selenium, statistics, LaTeX | Reproducible report. |
 | [`Aesthetics-Course-Essay-Preparation`](https://github.com/Cyh29hao/Aesthetics-Course-Essay-Preparation) | Aesthetics course essay material index. | Markdown, PDF, course notes | Documentation project. |
 | [`shuixian-skill`](https://github.com/Cyh29hao/shuixian-skill) | Codex self-mirror companion skill. | Python, Codex Skill, transcript import | Tool/skill project. |

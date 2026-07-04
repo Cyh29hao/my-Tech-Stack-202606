@@ -12,6 +12,7 @@
   --amber: #b96f00;
   --red: #b84545;
   --violet: #6b4fc6;
+  --blue: #2563eb;
   --shadow: 0 18px 42px rgba(17, 18, 20, 0.11);
 }
 
@@ -325,7 +326,7 @@ input {
 
 .lane-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
 }
 
@@ -360,6 +361,10 @@ input {
 
 .research .lane-code {
   background: var(--violet);
+}
+
+.security .lane-code {
+  background: var(--blue);
 }
 
 .delivery .lane-code {
@@ -578,6 +583,10 @@ input {
 
 .project-lane.research {
   background: var(--violet);
+}
+
+.project-lane.security {
+  background: var(--blue);
 }
 
 .project-lane.web {
