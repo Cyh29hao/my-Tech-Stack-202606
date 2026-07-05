@@ -5,276 +5,215 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="陈云海 / Cyh29hao 的技术流个人主页：上海交通大学集成电路学院本科生，公开作品覆盖 D2NN 科研实践、嵌入式系统、自动化工具、网络安全 CTF、Web 交付、信号处理、数据分析与技术写作。"
+      content="陈云海 / Cyh29hao 的技术流个人主页：上海交通大学集成电路学院 2024 级本科生，公开作品覆盖硬件 AI、嵌入式与软硬件系统、MATLAB 建模仿真、软件工具、Web 与 AI-assisted development。"
     />
-    <title>陈云海 / Cyh29hao - Technical Portfolio</title>
+    <title>陈云海 / Cyh29hao - 技术作品主页</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body data-lang="zh">
-    <header class="site-header" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="Back to top">
+  <body>
+    <header class="site-header" aria-label="页面导航">
+      <a class="brand" href="#top" aria-label="回到顶部">
         <span class="brand-mark">CYH</span>
-        <span class="brand-text">Chen Yunhai</span>
+        <span class="brand-name">陈云海</span>
       </a>
-      <nav class="nav-links" aria-label="Page sections">
-        <a href="#profile"><span class="zh">概览</span><span class="en">Profile</span></a>
-        <a href="#evidence"><span class="zh">能力</span><span class="en">Evidence</span></a>
-        <a href="#featured"><span class="zh">代表作品</span><span class="en">Featured</span></a>
-        <a href="#projects"><span class="zh">仓库索引</span><span class="en">Repos</span></a>
-        <a href="#writing"><span class="zh">写作</span><span class="en">Writing</span></a>
+      <nav class="nav-links" aria-label="主要分区">
+        <a href="#work">核心作品</a>
+        <a href="#skills">技能</a>
+        <a href="#projects">项目索引</a>
+        <a href="#about">关于我</a>
+        <a href="#contact">联系</a>
       </nav>
-      <div class="header-actions" aria-label="Language">
-        <button class="lang-button active" type="button" data-set-lang="zh">中文</button>
-        <button class="lang-button" type="button" data-set-lang="en">EN</button>
-      </div>
     </header>
 
     <main id="top">
-      <section class="hero" id="profile" aria-labelledby="hero-title">
-        <div class="section-inner hero-grid">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="section-inner hero-layout">
           <div class="hero-copy">
-            <p class="eyebrow">SJTU Integrated Circuits / Open-source technical resume</p>
-            <h1 id="hero-title">
-              <span class="zh">陈云海 / Cyh29hao</span>
-              <span class="en">Chen Yunhai / Cyh29hao</span>
-            </h1>
-            <p class="lead zh">
-              上海交通大学集成电路学院电子科学与技术本科生。我的公开作品集中在三件事：把硬件与算法问题做成能运行的工程，把陌生领域快速拆成可复现的学习路径，把 Agent 辅助工作落到可验证的产出上。
+            <p class="eyebrow">Shanghai Jiao Tong University · Integrated Circuits</p>
+            <h1 id="hero-title">陈云海 / Cyh29hao</h1>
+            <p class="hero-lead">
+              上海交通大学集成电路学院 2024 级本科生，居住在上海。我的公开作品主要围绕硬件 AI、嵌入式与软硬件系统、MATLAB 建模仿真、软件工具和 Web 交付展开。
             </p>
-            <p class="lead en">
-              Undergraduate in Electronic Science and Technology at SJTU School of Integrated Circuits. My public work focuses on runnable engineering artifacts, reproducible learning paths, and agent-assisted workflows with verification.
+            <p class="hero-note">
+              这个页面不是项目堆叠，而是一个技术流个人主页：先看我是谁，再看我做过哪些可以打开的作品，以及这些作品能说明什么能力。
             </p>
-            <div class="hero-actions">
-              <a class="primary-action" href="#featured">
-                <span class="zh">看代表作品</span>
-                <span class="en">View featured work</span>
-              </a>
-              <a class="secondary-action" href="https://github.com/Cyh29hao" target="_blank" rel="noreferrer">GitHub</a>
-              <a class="secondary-action" href="#projects">
-                <span class="zh">按方向筛选仓库</span>
-                <span class="en">Browse repositories</span>
-              </a>
+            <div class="hero-actions" aria-label="主要入口">
+              <a class="button primary" href="#work">先看核心作品</a>
+              <a class="button" href="#skills">看技能概览</a>
+              <a class="button" href="https://github.com/Cyh29hao" target="_blank" rel="noreferrer">GitHub</a>
             </div>
           </div>
 
-          <aside class="profile-card" aria-label="Resume snapshot">
-            <div class="profile-row">
-              <span class="profile-label"><span class="zh">教育</span><span class="en">Education</span></span>
-              <strong><span class="zh">上海交通大学，集成电路学院</span><span class="en">SJTU, School of Integrated Circuits</span></strong>
-              <small><span class="zh">电子科学与技术，本科 2024-2028 预计</span><span class="en">Electronic Science and Technology, B.S. expected 2028</span></small>
+          <aside class="identity-panel" aria-label="基本信息">
+            <div>
+              <span class="panel-label">身份</span>
+              <strong>上海交通大学集成电路学院本科生</strong>
+              <p>2024 级 · 上海</p>
             </div>
-            <div class="profile-row">
-              <span class="profile-label"><span class="zh">方向</span><span class="en">Focus</span></span>
-              <strong><span class="zh">硬件 + AI 算法 / 自动化 / 软硬结合研发</span><span class="en">Hardware + AI algorithms / automation / hardware-software work</span></strong>
-              <small><span class="zh">D2NN、嵌入式、信号处理、工具链、CTF 与技术写作</span><span class="en">D2NN, embedded systems, signal processing, tools, CTF, and technical writing</span></small>
+            <div>
+              <span class="panel-label">方向</span>
+              <strong>硬件背景 + 软件工具 + AI-assisted workflow</strong>
+              <p>偏工程学习与公开作品整理，重视可运行、可复查、边界清楚。</p>
             </div>
-            <div class="metric-grid" aria-label="Portfolio metrics">
-              <div>
-                <strong>22</strong>
-                <span><span class="zh">公开仓库索引</span><span class="en">indexed repos</span></span>
-              </div>
-              <div>
-                <strong>7</strong>
-                <span><span class="zh">能力方向</span><span class="en">work lanes</span></span>
-              </div>
-              <div>
-                <strong>2026</strong>
-                <span><span class="zh">持续更新</span><span class="en">active archive</span></span>
-              </div>
+            <div class="contact-mini">
+              <a href="mailto:cyh29hao@sjtu.edu.cn">cyh29hao@sjtu.edu.cn</a>
+              <span>Tel 19916730277</span>
+              <span>WeChat chenyunhai0108</span>
             </div>
           </aside>
         </div>
       </section>
 
-      <section class="section section-light" aria-labelledby="resume-title">
-        <div class="section-inner split-layout">
+      <section class="section section-plain" aria-labelledby="lanes-title">
+        <div class="section-inner">
+          <div class="section-heading narrow">
+            <p class="eyebrow">What I Work On</p>
+            <h2 id="lanes-title">我把公开项目收成四个方向</h2>
+            <p>分类不追求多，而是让陌生人能很快判断：哪些项目和目标实习方向有关，哪些只是补充经历。</p>
+          </div>
+          <div class="lane-grid">
+            <article>
+              <h3>硬件 AI / AI 与芯片相关</h3>
+              <p>D2NN、ViT/KD 复现、光电智能计算实验室网站，以及把科研练习整理成可复查版本的工作。</p>
+            </article>
+            <article>
+              <h3>嵌入式软件 / 软硬件系统</h3>
+              <p>ARM/TM4C、Energia、传感器读数、状态机、串口协议、PC 上位机与硬件实验背景。</p>
+            </article>
+            <article>
+              <h3>自动化 / 软件工具 / Web</h3>
+              <p>Python 工具、桌面应用、FastAPI/SQLite、Excel/Word 工作流、静态交互页面与 GitHub Pages。</p>
+            </article>
+            <article>
+              <h3>建模仿真与其他经历</h3>
+              <p>MATLAB 工程建模仿真、信号处理、数据分析；CTF、写作和 OI 经历放在次要区域自然补充。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section section-soft" aria-labelledby="work-title">
+        <div class="section-inner">
           <div class="section-heading">
-            <p class="section-kicker">Open-source Resume</p>
-            <h2 id="resume-title">
-              <span class="zh">用公开作品说明我现在能做什么</span>
-              <span class="en">What the public work says about me</span>
-            </h2>
-            <p class="zh">
-              这个页面不是完整简历，也不替代正式 PDF。它更像一份可点击的技术证据页：每个能力都尽量落到仓库、文档、比赛经历或可访问站点上。
-            </p>
-            <p class="en">
-              This is not a full PDF resume. It is a clickable evidence page where abilities are tied to repositories, documents, competitions, or live sites.
-            </p>
+            <p class="eyebrow">Featured Work</p>
+            <h2 id="work-title">最值得先打开的核心作品</h2>
+            <p>这些项目要么能体现较完整的工程交付，要么能说明我在一个方向上持续整理、验证和复盘。核心作品在索引中也会排在前面。</p>
           </div>
-          <div class="timeline" aria-label="Experience timeline">
+          <div id="coreProjects" class="core-grid" aria-label="核心作品列表"></div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section-plain" aria-labelledby="skills-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="eyebrow">Tech Stack / Skills</p>
+            <h2 id="skills-title">技能栈按证据整理</h2>
+            <p>这里避免把“用过一次”写成“熟练掌握”。分类来自公开仓库、课程项目和已确认经历。</p>
+          </div>
+
+          <div class="skills-grid">
             <article>
-              <span>2026.01 - now</span>
-              <h3><span class="zh">D2NN 科研实践与实验室官网</span><span class="en">D2NN research practice and lab website</span></h3>
-              <p class="zh">围绕衍射神经网络、ViT 与知识蒸馏做复现、版本整理和实验记录；同时推进上海交大光电智能计算实验室网站的开发、上线与维护。</p>
-              <p class="en">Reproducibility work around D2NN, ViT, and knowledge distillation; also developed, deployed, and maintained the SJTU Intelligent Optoelectronic Computing Lab website.</p>
+              <h3>编程语言</h3>
+              <p>Python、C、MATLAB、JavaScript/HTML/CSS、C++、Markdown/LaTeX。</p>
+              <small>证据：自动化工具、ARM/Energia、MATLAB cases、在线扫雷、OI/报告项目。</small>
             </article>
             <article>
-              <span>2026.05 - 2026.06</span>
-              <h3><span class="zh">SJTUCTF 2026 二等奖经历</span><span class="en">SJTUCTF 2026 second-prize archive</span></h3>
-              <p class="zh">线上赛使用 Codex 辅助快速入门和解题，线下赛断网自主思考；两场均获二等奖，公开仓库保留 write-up 与能力边界说明。</p>
-              <p class="en">Codex-assisted online round and no-network offline final; both second prize. The public archive keeps write-ups with clear boundaries.</p>
+              <h3>AI / Machine Learning</h3>
+              <p>PyTorch、Jupyter、D2NN、ViT、knowledge distillation、实验版本整理。</p>
+              <small>证据：D2NN Ver11r、D2NN final、个人 D2NN research practices。</small>
             </article>
             <article>
-              <span>2025 - now</span>
-              <h3><span class="zh">自动化工具、嵌入式与数据项目</span><span class="en">Automation, embedded systems, and data projects</span></h3>
-              <p class="zh">从 Energia/ARM 课程实验，到 Excel/邮件/航运业务自动化，再到 Selenium 数据抓取与统计报告，关注的是把真实流程拆成可运行工具。</p>
-              <p class="en">From Energia/ARM coursework to Excel/mail/maritime automation and Selenium-based data analysis, the common thread is turning real workflows into runnable tools.</p>
+              <h3>嵌入式 / 硬件</h3>
+              <p>TM4C1294/S800、Keil、Energia、UART、TimerA/SysTick、HX711、LM75BD、ADC、显示/按键状态机。</p>
+              <small>还有焊装万用表、温度传感与传输硬件调试、电路/电子技术/电磁场课程和实验经历。</small>
+            </article>
+            <article>
+              <h3>MATLAB / 建模仿真</h3>
+              <p>三次样条插值、遗传搜索/局部优化、Monte Carlo 可靠性仿真、MTTF、结果可视化。</p>
+              <small>证据：工程问题建模与仿真两个公开 case。</small>
+            </article>
+            <article>
+              <h3>Web / 自动化</h3>
+              <p>GitHub Pages、静态交互页面、PyQt5、FastAPI、SQLite、Excel/Word 自动化、Selenium 数据采集。</p>
+              <small>证据：实验室网站、在线扫雷、航运服务工具、Excel 同步、卡牌统计。</small>
+            </article>
+            <article>
+              <h3>AI-assisted Development</h3>
+              <p>较系统地使用 Codex、oh-my-codex、AGENTS.md、Markdown 上下文继承和版本化整理。</p>
+              <small>更接近“把 AI 编程工具纳入真实开发流程”，包括代码理解、修改、重构、文档整理、备份和长任务推进。</small>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="evidence" class="section section-muted" aria-labelledby="evidence-title">
+      <section id="projects" class="section section-soft" aria-labelledby="projects-title">
         <div class="section-inner">
-          <div class="section-heading compact">
-            <p class="section-kicker">Capability Evidence</p>
-            <h2 id="evidence-title">
-              <span class="zh">能力不是标签，是留下的证据</span>
-              <span class="en">Abilities, with evidence</span>
-            </h2>
-          </div>
-          <div class="evidence-list" aria-label="Capability evidence">
-            <article>
-              <span class="lane-dot research"></span>
-              <div>
-                <h3><span class="zh">AI 光计算与科研复现</span><span class="en">AI research practice</span></h3>
-                <p class="zh">D2NN / ViT / KD 的 notebook、版本说明、烟测脚本和开源边界；更偏向“能继续迭代的研究练习”，不是把学习记录包装成论文成果。</p>
-                <p class="en">D2NN / ViT / KD notebooks, version notes, smoke tests, and reproducibility boundaries; research practice, not inflated publication claims.</p>
-              </div>
-              <a href="https://github.com/Cyh29hao/D2NN-ViT-KD-Ver11r-Reproducible" target="_blank" rel="noreferrer">Ver11r</a>
-            </article>
-            <article>
-              <span class="lane-dot embedded"></span>
-              <div>
-                <h3><span class="zh">嵌入式控制逻辑</span><span class="en">Embedded control logic</span></h3>
-                <p class="zh">Energia、ARM/TM4C、状态机、TimerA、HX711、温度采集、显示与串口交互。重点是从课程实验抽出可公开、可阅读的代码与说明。</p>
-                <p class="en">Energia, ARM/TM4C, state machines, TimerA, HX711, sensing, display, and serial workflows with public code and documentation.</p>
-              </div>
-              <a href="https://github.com/Cyh29hao/smart-electronic-scale-based-on-Energia" target="_blank" rel="noreferrer">Scale</a>
-            </article>
-            <article>
-              <span class="lane-dot automation"></span>
-              <div>
-                <h3><span class="zh">本地自动化与工程交付</span><span class="en">Automation and delivery</span></h3>
-                <p class="zh">Python 桌面工具、FastAPI、SQLite、Excel/Word 工作流、打包脚本、实验室官网部署。更看重从需求到可用工具的闭环。</p>
-                <p class="en">Python desktop tools, FastAPI, SQLite, Excel/Word workflows, packaging scripts, and live website delivery.</p>
-              </div>
-              <a href="https://opticompt-lab.sjtu.edu.cn" target="_blank" rel="noreferrer">Live site</a>
-            </article>
-            <article>
-              <span class="lane-dot security"></span>
-              <div>
-                <h3><span class="zh">网络安全入门与 CTF</span><span class="en">Cybersecurity and CTF</span></h3>
-                <p class="zh">SJTUCTF 线上/线下赛、Web/Crypto/Reverse/Misc write-up、RSA 赛后复盘，以及使用 Agent 快速入门但不夸大能力的记录。</p>
-                <p class="en">SJTUCTF online/offline rounds, Web/Crypto/Reverse/Misc write-ups, RSA postmortem, and honest agent-assisted learning notes.</p>
-              </div>
-              <a href="https://github.com/Cyh29hao/SJTUCTF-2026-Experience" target="_blank" rel="noreferrer">CTF</a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="featured" class="section section-light" aria-labelledby="featured-title">
-        <div class="section-inner">
-          <div class="section-heading compact">
-            <p class="section-kicker">Featured Work</p>
-            <h2 id="featured-title">
-              <span class="zh">面试官可以优先看的 6 个作品</span>
-              <span class="en">Six projects worth opening first</span>
-            </h2>
-          </div>
-          <div class="featured-grid" id="featuredGrid" aria-label="Featured projects"></div>
-        </div>
-      </section>
-
-      <section id="projects" class="section section-white" aria-labelledby="projects-title">
-        <div class="section-inner">
-          <div class="section-heading compact">
-            <p class="section-kicker">Repository Index</p>
-            <h2 id="projects-title">
-              <span class="zh">完整仓库索引</span>
-              <span class="en">Repository index</span>
-            </h2>
-            <p class="zh">用方向筛选或直接搜索关键词。卡片默认只放结论，展开后看项目边界和证据。</p>
-            <p class="en">Filter by lane or search directly. Cards stay compact first; details show scope and evidence.</p>
+          <div class="section-heading">
+            <p class="eyebrow">Selected Repository Index</p>
+            <h2 id="projects-title">公开项目索引</h2>
+            <p>这里不是所有 GitHub 仓库的机械列表。fork、展示价值弱或容易显得凑数的项目没有放进主页主列表；核心作品默认置顶。</p>
           </div>
 
-          <div class="project-controls" aria-label="Project filters">
-            <div class="filter-buttons" role="group" aria-label="Filter projects by lane">
-              <button type="button" class="filter-button active" data-filter="all"><span class="zh">全部</span><span class="en">All</span></button>
-              <button type="button" class="filter-button" data-filter="research"><span class="zh">科研</span><span class="en">Research</span></button>
-              <button type="button" class="filter-button" data-filter="embedded"><span class="zh">嵌入式</span><span class="en">Embedded</span></button>
-              <button type="button" class="filter-button" data-filter="automation"><span class="zh">自动化</span><span class="en">Automation</span></button>
-              <button type="button" class="filter-button" data-filter="security"><span class="zh">安全</span><span class="en">Security</span></button>
-              <button type="button" class="filter-button" data-filter="web"><span class="zh">Web</span><span class="en">Web</span></button>
-              <button type="button" class="filter-button" data-filter="data"><span class="zh">数据/文档</span><span class="en">Data/docs</span></button>
-              <button type="button" class="filter-button" data-filter="writing"><span class="zh">写作</span><span class="en">Writing</span></button>
-              <button type="button" class="filter-button" data-filter="tooling"><span class="zh">工具链</span><span class="en">Tooling</span></button>
+          <div class="project-controls" aria-label="项目筛选">
+            <div class="filter-group" role="group" aria-label="按方向筛选">
+              <button class="filter-button active" type="button" data-filter="all">全部</button>
+              <button class="filter-button" type="button" data-filter="ai-hardware">硬件 AI</button>
+              <button class="filter-button" type="button" data-filter="embedded">嵌入式</button>
+              <button class="filter-button" type="button" data-filter="software">软件/Web</button>
+              <button class="filter-button" type="button" data-filter="modeling">建模/数据</button>
+              <button class="filter-button" type="button" data-filter="other">其他</button>
             </div>
             <label class="search-box">
-              <span class="zh">搜索</span>
-              <span class="en">Search</span>
-              <input id="projectSearch" type="search" placeholder="D2NN, Energia, CTF, Python..." />
+              <span>搜索</span>
+              <input id="projectSearch" type="search" placeholder="D2NN、Energia、MATLAB、Codex..." />
             </label>
           </div>
 
-          <p class="result-count" id="resultCount" aria-live="polite"></p>
-          <div class="project-grid" id="projectGrid"></div>
+          <p id="projectCount" class="result-count" aria-live="polite"></p>
+          <div id="projectList" class="project-list" aria-label="公开项目索引"></div>
         </div>
       </section>
 
-      <section id="writing" class="section section-muted" aria-labelledby="writing-title">
-        <div class="section-inner writing-layout">
+      <section id="about" class="section section-plain" aria-labelledby="about-title">
+        <div class="section-inner about-layout">
           <div class="section-heading">
-            <p class="section-kicker">Writing and Thinking</p>
-            <h2 id="writing-title">
-              <span class="zh">写作是次要证据，但能看出我怎么理解问题</span>
-              <span class="en">Writing is secondary evidence, but it shows how I think</span>
-            </h2>
-            <p class="zh">
-              我把公开写作放在项目之后：它不替代代码能力，但能展示我如何解释技术、反思 Agent 出错、以及把 D2NN 这样的科研学习内容讲给非专业读者。
-            </p>
-            <p class="en">
-              Writing comes after projects. It does not replace code evidence, but it shows how I explain technical ideas, reflect on agent failure, and translate D2NN learning into public notes.
-            </p>
-            <a class="inline-link" href="https://github.com/Cyh29hao/Public-Writing-and-AI-Notes" target="_blank" rel="noreferrer">
-              <span class="zh">打开公开写作索引</span>
-              <span class="en">Open writing archive</span>
-            </a>
+            <p class="eyebrow">About</p>
+            <h2 id="about-title">一些补充经历</h2>
+            <p>这些不是主页主线，但能补足我的学习方式和兴趣边界。</p>
           </div>
-          <div class="writing-cards">
+          <div class="about-list">
             <article>
-              <span>Published</span>
-              <h3><span class="zh">关于 AI 把事情干错了的反思</span><span class="en">Reflection on AI doing tasks incorrectly</span></h3>
-              <p class="zh">讨论 Agent 辅助工作中最容易被忽略的部分：不是“生成得像不像”，而是目标、资料、验证和人工判断是否真的接住了结果。</p>
-              <p class="en">A reflection on goals, source boundaries, verification, and human judgment in agent-assisted work.</p>
+              <h3>硬件课程与实验背景</h3>
+              <p>学过电路、电子技术、电磁场等课程；做过电路实验、电子技术实验、电磁场实验；焊装过万用表，也做过温度传感与传输相关的硬件调试。</p>
             </article>
             <article>
-              <span>Planned</span>
-              <h3><span class="zh">D2NN 科普文章</span><span class="en">D2NN public explainer</span></h3>
-              <p class="zh">计划把衍射神经网络从“光学 + AI”的口号拆成输入光场、衍射层、传播、探测器、仿真训练和开源复现边界。</p>
-              <p class="en">A planned explainer that separates optical propagation, diffractive layers, detector readout, simulation training, and reproducibility boundaries.</p>
+              <h3>CTF 与快速入门能力</h3>
+              <p>SJTUCTF 2026 线上赛和线下赛均获二等奖，合计近 700 元奖金。线上赛使用 Codex 辅助快速入门和解题，线下赛断网自主思考完成题目；相关 write-up 会明确 AI 辅助边界。</p>
+            </article>
+            <article>
+              <h3>写作与表达</h3>
+              <p>公开写作放在次要位置，包括对 AI 把事情干错的反思，以及计划中的 D2NN 科普。它主要体现表达和复盘，不替代代码项目。</p>
+            </article>
+            <article>
+              <h3>高中 OI 经历</h3>
+              <p>保留了一些 AI coding 之前的 C++ 算法练习，用来说明早期算法训练和调试习惯；它不是当前求职主页的主展示项。</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section section-note" aria-labelledby="boundary-title">
-        <div class="section-inner note-grid">
+      <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+        <div class="section-inner contact-layout">
           <div>
-            <p class="section-kicker">Boundary</p>
-            <h2 id="boundary-title">
-              <span class="zh">公开边界</span>
-              <span class="en">Public boundary</span>
-            </h2>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">联系我</h2>
+            <p>如果你想快速了解我的公开作品，建议从核心作品区开始；如果要联系我，下面是直接方式。</p>
           </div>
-          <div class="note-copy">
-            <p class="zh">
-              这里放的是公开仓库能支撑的事实和适合展示的经历。课程原始材料、私有业务数据、账号凭据、比赛现场附件、未公开微信后台链接和个人联系方式不会放进页面。Agent 辅助内容会尽量标明边界，不把工具协助包装成独立掌握。
-            </p>
-            <p class="en">
-              This page keeps to public repositories and display-safe experience. Course originals, private business data, credentials, challenge attachments, private WeChat backend links, and personal contact details are excluded. Agent-assisted content is bounded instead of overstated.
-            </p>
+          <div class="contact-card">
+            <a href="mailto:cyh29hao@sjtu.edu.cn">Email: cyh29hao@sjtu.edu.cn</a>
+            <span>Tel: 19916730277</span>
+            <span>WeChat: chenyunhai0108</span>
+            <a href="https://github.com/Cyh29hao" target="_blank" rel="noreferrer">GitHub: github.com/Cyh29hao</a>
           </div>
         </div>
       </section>
@@ -282,7 +221,7 @@
 
     <footer class="site-footer">
       <span>Chen Yunhai / Cyh29hao</span>
-      <a href="https://github.com/Cyh29hao/my-Tech-Stack-202606" target="_blank" rel="noreferrer">Source</a>
+      <a href="https://github.com/Cyh29hao/my-Tech-Stack-202606" target="_blank" rel="noreferrer">Source repository</a>
     </footer>
 
     <script src="./script.js" defer></script>
