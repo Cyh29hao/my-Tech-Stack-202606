@@ -8,8 +8,9 @@ const projects = [
     core: true,
     image: "https://raw.githubusercontent.com/Cyh29hao/Smart-Networked-Clock-System/main/docs/screenshots/home-1280x720.png",
     tags: ["C", "TM4C1294", "S800", "UART", "PyQt5"],
-    summary: "ARM/S800 智能联网时钟系统，包含 TM4C1294 板端 C 程序、PyQt5 PC 上位机、串口协议、数字孪生、网络对时/天气和日程提醒。",
-    value: "这个项目最能体现我把嵌入式课程任务推进成较完整软硬件系统的能力。README 已同步为更适合公开展示的名称和说明。"
+    summary: "从一门 ARM 大作业出发，我把它整理成了一个更完整的智能联网时钟系统：板端负责时间、按键、显示和串口事件，上位机负责配置、数字孪生、网络对时、天气和日程提醒。",
+    story: "这个项目的价值不在于功能名字多，而在于它把 MCU 固件、PC 上位机、串口协议、测试记录和提交包放在同一条工程链上。README 里保留了 Keil 构建、真机烧录、教师协议回归和最终 v2.2 的验证记录，所以陌生人能看到它不是一个只停在界面截图上的作业。",
+    value: "能说明：嵌入式状态机、串口协议、上位机协同、交付整理和验证意识。",
   },
   {
     name: "D2NN-ViT-KD-Ver11r-Reproducible",
@@ -19,8 +20,9 @@ const projects = [
     categoryName: "硬件 AI / AI 与芯片相关",
     core: true,
     tags: ["PyTorch", "Jupyter", "D2NN", "ViT", "KD"],
-    summary: "从 diffraction backbone 中整理出的 D2NN / ViT / knowledge distillation Ver11r 公开复现版本，强调版本说明、运行说明和开源边界。",
-    value: "它展示的是科研练习的工程化整理：哪些能公开、怎样复现、怎样说明版本，而不是夸大成论文成果。"
+    summary: "我从 diffraction backbone 的多版实验材料里，整理出一个更适合公开的 D2NN / ViT / knowledge distillation Ver11r 版本。",
+    story: "这个仓库重点不是把科研练习包装成成果，而是把“哪一版最好、怎么运行、哪些资产不能开源、验证到什么程度”讲清楚。它保留 notebook、脚本、版本说明和 smoke test 思路，也明确排除了数据集、ViT 权重和 checkpoint。",
+    value: "能说明：硬件 AI 方向的学习积累、复现意识、版本边界和开源发布判断。",
   },
   {
     name: "shuixian-skill",
@@ -31,8 +33,9 @@ const projects = [
     core: true,
     image: "https://raw.githubusercontent.com/Cyh29hao/shuixian-skill/main/assets/hero-preview-v12.png",
     tags: ["Python", "Codex Skill", "Importers", "Prompt Workflow"],
-    summary: "一个 Codex skill/tooling 项目，用于把结构化文本样本、聊天记录或素材整理成可配置的 self-mirror companion skill。",
-    value: "这个项目能体现我对 Codex skill、上下文管理、隐私边界、版本回滚和工具化 prompt workflow 的实际探索。"
+    summary: "这是一个围绕 Codex skill 的工具化项目，用来把结构化文本、聊天记录或素材整理成可配置的 self-mirror companion skill。",
+    story: "它不是一句“会用 AI”就结束的尝试，而是把导入器、画像分析、prompt 生成、隐私边界、starter pack 和版本回滚都做成了可检查的文件结构。这个项目也反映了我怎样使用 AGENTS.md、上下文继承和长任务管理来让 Codex 做更稳定的工程协作。",
+    value: "能说明：AI-assisted development、上下文管理、工具设计和对隐私/边界的敏感度。",
   },
   {
     name: "Static-Online-Minesweeper-Game",
@@ -43,8 +46,9 @@ const projects = [
     categoryName: "软件工具 / Web",
     core: true,
     tags: ["HTML", "JavaScript", "GitHub Pages", "Supabase"],
-    summary: "浏览器端静态扫雷逻辑题项目，包含可玩的页面、45 个题面、排行榜方案、localStorage fallback 和 puzzle audit 脚本。",
-    value: "它是一个轻量但完整的交互作品：能直接打开、能玩、能验证题面，也有线上部署。"
+    summary: "这是一个可以直接打开玩的静态在线扫雷逻辑题项目：前端负责交互，题面从一开始给出完整数字线索，玩家需要标出雷和安全格。",
+    story: "它的完整性体现在小地方：45 个整理过的 puzzle、浏览器本地玩法、可选 Supabase 排行榜、localStorage fallback，以及用于检查题面性质的 puzzle_audit.py。相比单纯写一个小游戏，它更像一个可以长期放在 GitHub Pages 上的轻量作品。",
+    value: "能说明：前端交互、静态部署、小游戏规则整理和可玩性打磨。",
   },
   {
     name: "The-SJTU-Intelligent-Optoelectronic-Computing-Lab",
@@ -55,8 +59,9 @@ const projects = [
     categoryName: "硬件 AI / Web 交付",
     core: true,
     tags: ["Website", "Deployment", "Maintenance"],
-    summary: "上海交通大学光电智能计算实验室网站仓库，配套线上站点，体现真实组织展示页的开发、上线和维护。",
-    value: "它说明我不只做本地练习，也能把真实团队/实验室的展示需求推进到可访问站点。"
+    summary: "这是上海交通大学光电智能计算实验室网站的公开仓库和线上站点，连接了我对硬件 AI 方向的兴趣和真实 Web 交付。",
+    story: "这个项目不是个人练习页，而是一个真实团队需要被外界访问和理解的窗口。它要求页面结构、内容呈现、部署和后续维护都尽量稳妥，也让我把“技术项目展示”从个人仓库扩展到组织级页面。",
+    value: "能说明：Web 交付、信息组织、部署维护和实验室方向相关背景。",
   },
   {
     name: "Engineering-Modeling-and-Simulation-MATLAB-Cases",
@@ -65,9 +70,11 @@ const projects = [
     category: "modeling",
     categoryName: "MATLAB / 建模仿真",
     core: true,
+    image: "https://raw.githubusercontent.com/Cyh29hao/Engineering-Modeling-and-Simulation-MATLAB-Cases/main/case2/figures/case2_submit_reliability.png",
     tags: ["MATLAB", "Spline", "Genetic Search", "Monte Carlo"],
-    summary: "工程问题建模与仿真课程两个公开 case：测量点优化与系统可靠性/MTTF Monte Carlo 仿真。",
-    value: "它用可运行代码、结果图和公开边界说明展示 MATLAB 建模、仿真和工程问题求解能力。"
+    summary: "我从工程问题建模与仿真课程文件夹里实际核对并整理出两个适合公开的 MATLAB case：测量点优化和系统可靠性仿真。",
+    story: "Case 1 用三次样条插值、代价函数和遗传搜索寻找测量点方案；Case 2 用 Monte Carlo 估计可靠度和 MTTF，并记录失效后 revival 现象。公开仓库只保留代码、数据、结果图表和运行说明，不机械上传课程题面、报告和历史备份。",
+    value: "能说明：MATLAB 建模、仿真、优化、结果可视化，以及公开材料筛选能力。",
   },
   {
     name: "smart-electronic-scale-based-on-Energia",
@@ -76,8 +83,9 @@ const projects = [
     category: "embedded",
     categoryName: "嵌入式 / 软硬件系统",
     tags: ["Energia", "HX711", "TimerA", "Calibration"],
-    summary: "Energia + HX711 智能电子秤原型，包含校准、去皮、单位切换、滤波和串口输出。",
-    value: "适合作为传感器读数、交互状态和数据稳定性的嵌入式小项目样本。"
+    summary: "一个 Energia + HX711 的智能电子秤原型，围绕称重读数、校准、去皮、单位切换、滤波和串口输出展开。",
+    story: "项目把传感器读数和用户交互放到同一条状态流程里：读数需要稳定，按钮需要可用，校准参数需要可解释，最终输出也要便于调试。它是一个小型但比较完整的嵌入式课程样本。",
+    value: "能说明：传感器接口、数据滤波、标定和嵌入式交互状态设计。",
   },
   {
     name: "Simple-water-dispenser-based-on-Energia",
@@ -86,8 +94,9 @@ const projects = [
     category: "embedded",
     categoryName: "嵌入式 / 状态机",
     tags: ["Energia", "FSM", "TimerA", "LED"],
-    summary: "简易饮水机状态机项目，用按键和 LED 模拟童锁、解锁和放水流程。",
-    value: "小而清楚，适合展示状态机设计、课程项目整理和中英双语 README。"
+    summary: "一个简易饮水机状态机项目，用按键和 LED 模拟童锁、解锁和放水流程。",
+    story: "这个项目很小，但边界清楚：它关注的是有限状态机如何把真实设备流程拆成可验证的状态和转移。公开仓库保留代码、状态图/流程图和双语说明，不把课程报告机械放进来。",
+    value: "能说明：状态机建模、嵌入式入门交互和课程项目公开整理。",
   },
   {
     name: "ARM-based-temperature-sensing-and-transmission-project",
@@ -97,7 +106,8 @@ const projects = [
     categoryName: "嵌入式 / 硬件实验",
     tags: ["C", "ARM", "LM75BD", "ADC", "TM1638"],
     summary: "ARM 温度采集与传输综合实验，包含双板 Keil 工程、LM75BD、ADC、显示、编码传输和报告。",
-    value: "能体现较长硬件实验链条中的模块组织和调试经历。"
+    story: "相比单点功能，这个实验链条更长：温度与电压数据需要被采集、显示、编码、传输和复核。它也补足了我偏硬件背景中的实验与调试痕迹。",
+    value: "能说明：硬件实验链路、C/Keil 工程组织和基础调试经验。",
   },
   {
     name: "Signals-and-Systems-Course-Project",
@@ -106,8 +116,9 @@ const projects = [
     category: "modeling",
     categoryName: "建模 / 信号处理",
     tags: ["Python", "FFT", "Audio", "Tkinter"],
-    summary: "信号与系统课程项目公开版：音频傅里叶变换、频谱可视化、低通滤波和简易人声消除。",
-    value: "公开版本排除了课程 PDF、原始歌曲样例、提交包、exe 和含学号报告，只保留可复现实验。"
+    summary: "信号与系统课程项目公开版，围绕音频傅里叶变换、频谱可视化、低通滤波和简易人声消除整理。",
+    story: "我把原始课程提交材料收成一个更干净的公开版本：保留源代码、Tkinter GUI、合成 demo 音频和运行说明，排除课程 PDF、原始歌曲样例、exe 和含学号报告。它的重点是让课程理论能被重新运行和检查。",
+    value: "能说明：信号处理基础、Python 实验整理和公开边界判断。",
   },
   {
     name: "AMS-Assistant-for-Maritime-Service",
@@ -117,7 +128,8 @@ const projects = [
     categoryName: "自动化 / 桌面工具",
     tags: ["Python", "Desktop", "Excel", "Word"],
     summary: "面向航运服务流程的本地桌面自动化工作台，覆盖合同、通关、船期、表格同步和业务包机制。",
-    value: "它更像真实工作流工具原型，而不是单一脚本练习。"
+    story: "这个项目来自真实业务流程中的重复劳动：文档要生成，表格要同步，信息入口要统一，私密业务包也要和公开代码分开。它不是单一脚本，而是一个工作台式原型。",
+    value: "能说明：需求拆解、办公自动化、桌面工具和数据边界意识。",
   },
   {
     name: "Mail-Sorting-Assistant-for-Maritime-Service",
@@ -127,7 +139,8 @@ const projects = [
     categoryName: "自动化 / 服务端",
     tags: ["Python", "FastAPI", "SQLite", "IMAP"],
     summary: "航运邮件同步、抽取和查询 MVP，包含 FastAPI、SQLite、IMAP 增量同步和网页界面。",
-    value: "把邮件流中的信息抽取需求做成可运行服务。"
+    story: "它把散落在邮件里的业务信息变成可查询、可抽取、可追踪的本地服务。项目规模不大，但从 IMAP 同步到数据库、规则抽取和 Web UI 都有一条完整路径。",
+    value: "能说明：轻量后端、数据入库、业务信息抽取和原型交付。",
   },
   {
     name: "Automatic-Sync-Assistant-for-Excel-Files",
@@ -137,7 +150,8 @@ const projects = [
     categoryName: "自动化 / 办公工具",
     tags: ["Python", "Excel", "GUI", "PyInstaller"],
     summary: "Excel Sync Manager V1，用于源表监听、列同步、锁文件重试和打包交付。",
-    value: "面向日常办公重复流程的小工具。"
+    story: "这个小工具面对的是很日常但容易出错的办公流程：多个表格之间要同步，Excel/WPS 可能锁文件，用户需要一个可操作界面而不是命令行。项目记录了从脚本到 GUI 再到打包的过程。",
+    value: "能说明：办公自动化、异常处理、GUI 包装和交付意识。",
   },
   {
     name: "clash-royale-card-balance-statistics",
@@ -147,7 +161,8 @@ const projects = [
     categoryName: "数据分析 / 报告",
     tags: ["Python", "Selenium", "Statistics", "LaTeX"],
     summary: "基于 RoyaleAPI 的概率统计课程项目，报告 168 张卡牌和 39,429,252 加权 matchup 样本。",
-    value: "展示从网页数据采集、清洗、统计到 LaTeX/PDF 报告的闭环。"
+    story: "这个项目把网页数据采集、清洗、加权统计、可视化和 LaTeX/PDF 报告串成了一条完整流水线。它更像一次数据分析课程项目的公开复盘，而不是单纯爬虫练习。",
+    value: "能说明：数据采集、统计分析、报告生成和结果表达。",
   },
   {
     name: "D2NN-ViT-KD-final",
@@ -157,7 +172,8 @@ const projects = [
     categoryName: "硬件 AI / 阶段归档",
     tags: ["Jupyter", "PyTorch", "D2NN", "ViT"],
     summary: "较早的 D2NN / ViT / KD 复现打包版本，适合作为 Ver11r 严格公开版之前的阶段性痕迹。",
-    value: "放在核心 Ver11r 后面，说明研究练习从草稿到归档的过程。"
+    story: "它保留了复现工作从草稿到归档的中间形态：notebook、requirements、路径说明、缓存和报告都在里面。现在它不再作为首推项目，而是作为核心 Ver11r 的背景材料。",
+    value: "能说明：科研练习迭代过程和早期整理方式。",
   },
   {
     name: "My-own-D2NN-Research-Practices",
@@ -167,7 +183,8 @@ const projects = [
     categoryName: "硬件 AI / 学习轨迹",
     tags: ["Jupyter", "D2NN", "CIFAR-10", "ViT"],
     summary: "个人 D2NN 研究练习空间，包含 D2NN/CIFAR-10、ViT、KD notebook 和设计笔记。",
-    value: "保留探索期材料，适合看学习轨迹。"
+    story: "它更像一个开放学习轨迹：有探索、对比、试错和整理。放在主页中不是为了证明成熟成果，而是让人看到我如何从零碎实验逐步靠近更严格的复现版本。",
+    value: "能说明：学习轨迹、实验记录和研究方向兴趣。",
   },
   {
     name: "SJTUCTF-2026-Experience",
@@ -177,7 +194,8 @@ const projects = [
     categoryName: "其他 / CTF",
     tags: ["CTF", "Web", "Crypto", "Reverse", "Codex"],
     summary: "SJTUCTF 2026 线上赛、线下赛经历归档；两场均二等奖，线上使用 Codex 辅助，线下断网自主思考。",
-    value: "作为网络安全方向素养、快速入门和驾驭 Agent 的补充证据，不放在主页主线。"
+    story: "这个仓库把 write-up 当成经历主线，但也明确说明 AI 辅助边界。它想呈现的是我能快速进入陌生领域、用 Agent 辅助学习和复盘，同时在线下断网环境下完成自己会做的题。",
+    value: "能说明：安全方向素养、快速入门能力和对 Agent 能力边界的认识。",
   },
   {
     name: "Public-Writing-and-AI-Notes",
@@ -187,7 +205,8 @@ const projects = [
     categoryName: "其他 / 写作",
     tags: ["Writing", "AI Reflection", "D2NN Explainer"],
     summary: "公开写作和 AI 使用反思索引，包括对 AI 把事情干错的思考和 D2NN 科普计划。",
-    value: "用于补充表达、复盘和技术解释能力，不作为核心工程项目。"
+    story: "写作在主页里是次要证据，但它能补充说明我如何解释技术、复盘工具失误、把 D2NN 这类内容讲给非专业读者。它不替代代码项目，也不会被包装成工程成果。",
+    value: "能说明：表达能力、技术解释和反思习惯。",
   },
   {
     name: "Interesting-algorithms-in-my-OI-journey",
@@ -197,8 +216,9 @@ const projects = [
     categoryName: "其他 / OI",
     tags: ["C++", "Algorithms", "OI"],
     summary: "高中 OI 时期 C++ 算法旧档，写于 AI coding 之前。",
-    value: "说明早期算法训练和调试习惯；在主页中只作为次要经历。"
-  }
+    story: "它不是当前主页的主线，但能说明我早期做过算法训练，也留下了一些纯手写 C++ 练习痕迹。放在次要区域，比把它包装成核心项目更诚实。",
+    value: "能说明：早期算法训练和调试习惯。",
+  },
 ];
 
 const coreGrid = document.querySelector("#coreProjects");
@@ -215,21 +235,28 @@ function tagsMarkup(tags) {
 function renderCoreProjects() {
   coreGrid.innerHTML = projects
     .filter((project) => project.core)
-    .map((project) => {
+    .map((project, index) => {
       const image = project.image
         ? `<div class="core-media"><img src="${project.image}" alt="${project.title} 预览图" loading="lazy" /></div>`
+        : `<aside class="core-note"><span>${project.categoryName}</span><strong>${project.tags.slice(0, 3).join(" / ")}</strong><small>${project.value}</small></aside>`;
+      const liveLink = project.liveUrl
+        ? `<a class="project-link" href="${project.liveUrl}" target="_blank" rel="noreferrer">打开在线版本</a>`
         : "";
       return `
         <article class="core-card ${project.image ? "" : "no-image"}">
-          <div>
-            <span class="core-label">★ 核心作品</span>
+          <div class="core-content">
+            <div class="core-kicker">
+              <span class="core-label">★ 核心作品</span>
+              <span class="core-number">${String(index + 1).padStart(2, "0")}</span>
+            </div>
             <h3>${project.title}</h3>
-            <p>${project.summary}</p>
+            <p class="core-summary">${project.summary}</p>
+            <p class="core-story">${project.story}</p>
             <p class="project-value">${project.value}</p>
             <div class="meta-list">${tagsMarkup(project.tags)}</div>
             <div class="core-actions">
-              <a class="project-link" href="${project.url}" target="_blank" rel="noreferrer">打开仓库</a>
-              ${project.liveUrl ? `<a class="project-link" href="${project.liveUrl}" target="_blank" rel="noreferrer">打开在线版本</a>` : ""}
+              <a class="project-link primary-link" href="${project.url}" target="_blank" rel="noreferrer">打开仓库</a>
+              ${liveLink}
             </div>
           </div>
           ${image}
@@ -247,8 +274,9 @@ function projectMatches(project, query) {
     project.title,
     project.categoryName,
     project.summary,
+    project.story,
     project.value,
-    project.tags.join(" ")
+    project.tags.join(" "),
   ].join(" ").toLowerCase();
   return haystack.includes(query.toLowerCase());
 }
@@ -264,6 +292,7 @@ function renderProjectList() {
         <div>
           <h3>${project.title}</h3>
           <p>${project.summary}</p>
+          <p class="project-storyline">${project.value}</p>
           <div class="project-tags">${project.tags.map((tag) => `<span>${tag}</span>`).join("")}</div>
         </div>
         <a class="project-link" href="${project.url}" target="_blank" rel="noreferrer">打开</a>
