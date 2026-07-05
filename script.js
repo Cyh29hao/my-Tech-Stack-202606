@@ -115,6 +115,24 @@ const projects = [
     }
   },
   {
+    name: "Signals-and-Systems-Course-Project",
+    url: "https://github.com/Cyh29hao/Signals-and-Systems-Course-Project",
+    lane: "data",
+    tags: ["Python", "Signal Processing", "FFT", "Audio", "GUI"],
+    zh: {
+      lane: "数据/文档",
+      summary: "信号与系统课程大作业公开版：音频傅里叶变换、频谱可视化、低通滤波和简易人声消除。",
+      detail: "公开仓库只保留源码、Tkinter GUI、严格运行说明和可生成的合成 demo 音频；课程 PDF、原始歌曲样例、提交包、exe 和含学号报告均排除。",
+      value: "展示把课程理论落到可复现 Python 实验、结果图和公开边界整理上的能力。"
+    },
+    en: {
+      lane: "Data/docs",
+      summary: "Public Signals and Systems coursework archive: Fourier audio transforms, spectra, low-pass filtering, and a simple voice eliminator.",
+      detail: "Keeps source code, Tkinter GUIs, strict run instructions, and generated demo audio; excludes course PDFs, original song samples, submission packages, executables, and private report metadata.",
+      value: "Shows course theory turned into reproducible Python experiments, figures, and public-release boundaries."
+    }
+  },
+  {
     name: "qianrushidazuoye",
     url: "https://github.com/Cyh29hao/qianrushidazuoye",
     lane: "embedded",

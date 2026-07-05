@@ -17,7 +17,7 @@ Main directions:
 - Embedded systems: Energia, ARM/TM4C, state machines, sensors, display, serial workflows.
 - Automation and delivery: Python desktop tools, FastAPI, SQLite, Excel/Word workflows, web deployment.
 - Cybersecurity learning: SJTUCTF 2026 online/offline competition archive and write-ups.
-- Data and documentation: Selenium data collection, statistics reports, course-material organization.
+- Data and documentation: signal-processing coursework, Selenium data collection, statistics reports, course-material organization.
 - Technical writing: public WeChat/article notes, D2NN explainer planning, agent-assisted writing boundaries.
 
 ## What Changed in This Version
@@ -42,14 +42,14 @@ Main directions:
 
 ## Full Indexed Repository Set
 
-The website currently indexes 21 public repositories across 7 directions:
+The website currently indexes 22 public repositories across 7 directions:
 
 - Research: D2NN / ViT / KD repositories.
 - Embedded: ARM and Energia course projects.
 - Automation: desktop and service workflow tools.
 - Security: SJTUCTF 2026 archive.
 - Web: lab website and static interactive projects.
-- Data/docs: statistical analysis and course-document organization.
+- Data/docs: signal-processing coursework, statistical analysis, and course-document organization.
 - Writing/tooling: public writing notes, Codex skills, and portfolio/toolchain repositories.
 
 ## Public Boundary
