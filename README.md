@@ -2,9 +2,11 @@
 
 This repository powers my public technical portfolio:
 
-[https://cyh29hao.github.io/my-Tech-Stack-202606/](https://cyh29hao.github.io/my-Tech-Stack-202606/)
+[Portfolio website](https://cyh29hao.github.io/my-Tech-Stack-202606/) · [Lab site](https://opticompt-lab.sjtu.edu.cn) · [Minesweeper](https://cyh29hao.github.io/Static-Online-Minesweeper-Game/) · [GitHub profile](https://github.com/Cyh29hao)
 
 It is designed as an open-source-work-oriented personal homepage rather than a long tech-stack checklist. The page introduces who I am, what I work on, which projects are most worth opening first, and which public repositories support each ability claim.
+
+> Last refreshed: 2026-08-22, UTC+8. This README is based on public GitHub repositories plus a small amount of resume context from local profile materials. Private contact details and non-public files are intentionally not included.
 
 ## Current Focus
 

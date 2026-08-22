@@ -315,7 +315,7 @@ function technicalList(project) {
 
 function projectLinks(project, primaryText = "打开仓库") {
   const liveLink = project.liveUrl
-    ? `<a class="project-link" href="${project.liveUrl}" target="_blank" rel="noreferrer">打开在线版本</a>`
+    ? `<a class="project-link live-link" href="${project.liveUrl}" target="_blank" rel="noreferrer">打开在线版本</a>`
     : "";
   return `
     <div class="project-actions">
@@ -415,7 +415,7 @@ function renderProjectList() {
                 ${isExpanded ? "收起技术要点" : "展开技术要点"}
               </button>
               <a class="project-link" href="${project.url}" target="_blank" rel="noreferrer">仓库</a>
-              ${project.liveUrl ? `<a class="project-link" href="${project.liveUrl}" target="_blank" rel="noreferrer">在线</a>` : ""}
+              ${project.liveUrl ? `<a class="project-link live-link" href="${project.liveUrl}" target="_blank" rel="noreferrer">在线</a>` : ""}
             </div>
             ${
               isExpanded

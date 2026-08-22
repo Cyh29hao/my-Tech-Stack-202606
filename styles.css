@@ -134,6 +134,7 @@ button {
 
 .section-inner {
   width: min(1160px, calc(100% - 36px));
+  min-width: 0;
   margin: 0 auto;
 }
 
@@ -152,6 +153,15 @@ button {
   align-items: center;
 }
 
+.hero-layout > *,
+.section-heading,
+.identity-panel,
+.project-card,
+.spotlight-panel,
+.contact-card {
+  min-width: 0;
+}
+
 .eyebrow {
   margin: 0 0 10px;
   color: var(--green);
@@ -159,6 +169,8 @@ button {
   font-weight: 850;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .hero h1,
@@ -178,12 +190,14 @@ button {
   color: var(--text);
   font-size: 1.18rem;
   line-height: 1.76;
+  overflow-wrap: anywhere;
 }
 
 .hero-note {
   max-width: 760px;
   margin: 14px 0 0;
   color: var(--muted);
+  overflow-wrap: anywhere;
 }
 
 .hero-actions {
@@ -198,6 +212,7 @@ button {
 .project-card-toggle {
   display: inline-flex;
   min-height: 44px;
+  max-width: 100%;
   align-items: center;
   justify-content: center;
   border: 1px solid var(--line-strong);
@@ -213,6 +228,12 @@ button {
   border-color: var(--black);
   background: var(--black);
   color: #fff;
+}
+
+.button.live-button {
+  border-color: rgba(8, 122, 124, 0.36);
+  background: #e9fbf7;
+  color: #0b515b;
 }
 
 .button:hover,
@@ -255,12 +276,15 @@ button {
   display: block;
   margin-top: 4px;
   font-size: 1.02rem;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .identity-panel p,
 .contact-mini {
   margin: 6px 0 0;
   color: var(--muted);
+  overflow-wrap: anywhere;
 }
 
 .panel-label {
@@ -677,6 +701,12 @@ button {
   white-space: nowrap;
 }
 
+.project-link.live-link {
+  border-color: rgba(8, 122, 124, 0.34);
+  background: #e9fbf7;
+  color: #0b515b;
+}
+
 .about-layout,
 .contact-layout {
   display: grid;
@@ -763,6 +793,7 @@ button {
   body * {
     min-width: 0;
     overflow-wrap: anywhere;
+    word-break: break-word;
   }
 
   .site-header {
@@ -779,12 +810,19 @@ button {
   }
 
   .section-inner {
-    width: calc(100% - 28px);
-    max-width: calc(100vw - 28px);
+    width: 100%;
+    max-width: 100%;
+    padding-right: 14px;
+    padding-left: 14px;
   }
 
   .hero h1 {
     font-size: 2rem;
+  }
+
+  .eyebrow {
+    letter-spacing: 0.03em;
+    line-height: 1.45;
   }
 
   .hero-lead {
@@ -802,6 +840,7 @@ button {
   .project-actions .project-link,
   .project-card-actions .project-link,
   .project-card-toggle {
+    max-width: 100%;
     width: 100%;
   }
 
